@@ -9,7 +9,7 @@
     "gameSystemId": "sys-9fe4-1dc3-b7c2-73cf",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 20,
+    "revision": 21,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -11951,6 +11951,90 @@
                 "value": 1
               }
             ]
+          },
+          {
+            "name": "Frag grenades",
+            "id": "f3a2-8101-4a80-a101",
+            "hidden": false,
+            "import": true,
+            "targetId": "60e4-ca33-2e68-9afc",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "f3a2-8102-4a80-a102",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "f3a2-8103-4a80-a103",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Krak grenades",
+            "id": "f3a2-8104-4a80-a104",
+            "hidden": false,
+            "import": true,
+            "targetId": "fa20-82bc-c7de-9e97",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "f3a2-8105-4a80-a105",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "f3a2-8106-4a80-a106",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Melta bombs",
+            "id": "f3a2-8107-4a80-a107",
+            "hidden": false,
+            "import": true,
+            "targetId": "2eb4-687e-a515-ee3d",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "f3a2-8108-4a80-a108",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "f3a2-8109-4a80-a109",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
           }
         ],
         "modifiers": [
@@ -12034,7 +12118,7 @@
                   },
                   {
                     "name": "Special Rules",
-                    "$text": "Shred (4+), Bane of the Great Beasts",
+                    "$text": "Bane of the Great Beasts",
                     "typeId": "ebe0-7b28-b40c-694e"
                   },
                   {
@@ -12049,7 +12133,7 @@
               {
                 "name": "Bane of the Great Beasts",
                 "id": "00ac-e038-ad25-bf27",
-                "description": "Once per Assault Phase, when an attack made with the Viridian Blade inflicts an unsaved Wound on a Model with Toughness 5 or higher, increase the Damage of the first such Wound by 1. This bonus applies only once per phase and is resolved before any Damage Mitigation rolls.",
+                "description": "Bane of the Great Beasts\nTiming: Once per Assault Phase.\nCondition: An attack made with the Viridian Blade inflicts an unsaved Wound on a Model with Toughness 5 or higher.\nEffect: Increase the Damage Characteristic of that Wound by 1. This bonus is applied before Damage Mitigation rolls. Only one Wound per Assault Phase can benefit from this rule.",
                 "hidden": false
               }
             ]
@@ -12269,7 +12353,7 @@
               },
               {
                 "name": "Description",
-                "$text": "The Deathbringer's Aegis is a relic suit of Terminator armour fitted with ancient life-sustaining mechanisms. Holguin has an Armour Save of 2+, an Invulnerable Save of 4+ and the Feel No Pain (5+) Special Rule.",
+                "$text": "Ancient Terminator armour fitted with relic life-sustaining mechanisms.\nEffect: Holguin has an Armour Save of 2+, an Invulnerable Save of 4+ and the Feel No Pain (5+) Special Rule.",
                 "typeId": "9944-2f6d-d61b-03b5"
               }
             ]
@@ -12279,7 +12363,7 @@
           {
             "name": "Oaths of the Deathwing",
             "id": "00ac-e03d-ad2a-bf2c",
-            "description": "At the start of each Assault Phase, if Holguin is part of a Unit whose Models all have the Dark Angels Trait, choose one of the following effects. The chosen effect lasts until the end of that Assault Phase.\nSword of the Order: Each Model in Holguin's Unit, including Holguin, increases its Attacks Characteristic by 1.\nShield of the Order: The first unsaved Wound allocated to any Model in Holguin's Unit during that Assault Phase has its Damage Characteristic reduced by 1 (to a minimum of 1). This reduction cannot be combined with another Damage reduction applied to the same Wound.",
+            "description": "Oaths of the Deathwing\nTiming: At the start of each Assault Phase.\nCondition: Holguin is part of a Unit in which every Model has the Dark Angels Trait.\nEffect: Choose one of the following oaths. The chosen oath lasts until the end of that Assault Phase.\nSword of the Order: Each Model in Holguin's Unit, including Holguin, increases its Attacks Characteristic by 1.\nShield of the Order: Reduce the Damage Characteristic of the first unsaved Wound allocated to any Model in Holguin's Unit during this Assault Phase by 1 (to a minimum of 1). Do not combine this reduction with any other reduction to the same Wound.",
             "hidden": false
           }
         ]
@@ -12346,6 +12430,146 @@
             "import": true,
             "targetId": "969e-8b5b-1410-cfc6",
             "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Frag grenades",
+            "id": "f3a2-810a-4a80-a10a",
+            "hidden": false,
+            "import": true,
+            "targetId": "60e4-ca33-2e68-9afc",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "f3a2-810b-4a80-a10b",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "f3a2-810c-4a80-a10c",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Krak grenades",
+            "id": "f3a2-810d-4a80-a10d",
+            "hidden": false,
+            "import": true,
+            "targetId": "fa20-82bc-c7de-9e97",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "f3a2-810e-4a80-a10e",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "f3a2-810f-4a80-a10f",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Melta bombs",
+            "id": "f3a2-8110-4a80-a110",
+            "hidden": false,
+            "import": true,
+            "targetId": "2eb4-687e-a515-ee3d",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "f3a2-8111-4a80-a111",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "f3a2-8112-4a80-a112",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Rad grenades",
+            "id": "f3a2-8113-4a80-a113",
+            "hidden": false,
+            "import": true,
+            "targetId": "cd5f-1eff-df69-6bd2",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "f3a2-8114-4a80-a114",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "f3a2-8115-4a80-a115",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Phosphex bombs",
+            "id": "f3a2-8116-4a80-a116",
+            "hidden": false,
+            "import": true,
+            "targetId": "5ad2-c3b4-f5eb-5b10",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "f3a2-8117-4a80-a117",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "f3a2-8118-4a80-a118",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
           }
         ],
         "modifiers": [
@@ -12367,27 +12591,7 @@
             ]
           }
         ],
-        "profiles": [
-          {
-            "name": "The Dreadbringer's Plate",
-            "id": "00ac-e076-ad63-bf65",
-            "hidden": false,
-            "typeId": "5ec5-e0c3-1701-6f16",
-            "typeName": "Wargear",
-            "characteristics": [
-              {
-                "name": "Summary",
-                "$text": "Armour Save 2+; Invulnerable Save 4+; Dreadbringer's Ward (Advanced Reaction).",
-                "typeId": "8e7d-a0ae-fd85-983c"
-              },
-              {
-                "name": "Description",
-                "$text": "An artificer-wrought suit equipped with sealed protective systems and ancient energy-field generators. Farith Redloss has an Armour Save of 2+ and an Invulnerable Save of 4+. The armour grants the Dreadbringer's Ward Advanced Reaction, described separately.",
-                "typeId": "9944-2f6d-d61b-03b5"
-              }
-            ]
-          }
-        ],
+        "profiles": [],
         "selectionEntries": [
           {
             "name": "The Axe of Castigation",
@@ -12430,7 +12634,7 @@
                   },
                   {
                     "name": "AM",
-                    "$text": "A-1",
+                    "$text": "-1",
                     "typeId": "03d0-6094-84f0-e27e"
                   },
                   {
@@ -12509,7 +12713,7 @@
               {
                 "name": "The Axe of Castigation",
                 "id": "00ac-e072-ad5f-bf61",
-                "description": "The Axe of Castigation has two melee profiles. Each time Redloss fights with this weapon, choose one profile to use for all of his attacks in that Strike Step.\nOverhead Strike: A deliberate, armour-breaking blow. The bearer makes one fewer Attack (minimum 1) when using this profile; Shred (3+), Damage 2.\nSweeping Strike: A broad executioner's arc; Strength +1, Reaping Blow (3).",
+                "description": "The Axe of Castigation has two Melee Weapon profiles.\nTiming: Each time Redloss is selected to make attacks with this weapon in a Strike Step.\nEffect: Choose one of the profiles below. All attacks made with this weapon during that Strike Step use the selected profile.\nOverhead Strike: AM -1, Damage 2, Shred (3+).\nSweeping Strike: Strength +1, Reaping Blow (3).",
                 "hidden": false
               }
             ]
@@ -12682,20 +12886,14 @@
           {
             "name": "Gambit – The Executioner's Sentence",
             "id": "00ac-e078-ad65-bf67",
-            "description": "Challenge Gambit – declare when choosing Gambits for a Challenge. During the next Strike Step, Farith Redloss makes 2 fewer Attacks (to a minimum of 1). In exchange, when resolving Wounds inflicted by his Axe of Castigation against the opposing Model in this Challenge, worsen that Model's Invulnerable Save by 1 (for example 4+ becomes 5+, to a maximum of 6+). This only affects saves against the Axe of Castigation in that Strike Step. It has no effect on a Model without an Invulnerable Save.",
+            "description": "The Executioner's Sentence\nTiming: When selecting Gambits for a Challenge.\nCondition: Farith Redloss is fighting a Challenge and uses the Axe of Castigation.\nEffect: During the following Strike Step, Redloss suffers -2 Attacks (to a minimum of 1). Against Wounds inflicted by the Axe of Castigation in that Strike Step, the opposing Model worsens its Invulnerable Save by 1 (for example 4+ becomes 5+, to a maximum of 6+). This has no effect if the opponent has no Invulnerable Save.",
             "hidden": false
-          },
-          {
-            "name": "Dreadbringer's Ward",
-            "id": "f3a1-7004-4a80-9004",
-            "hidden": false,
-            "description": "Advanced Reaction – Shooting. Reaction Cost: 2 Reaction Points. Once per battle, when an enemy Unit declares a Shooting Attack against a Unit containing Farith Redloss, and before Hit Tests are made, the controlling player may declare Dreadbringer's Ward and spend 2 Reaction Points. Until that enemy Unit has completely resolved its Shooting Attack, reduce the Damage Characteristic of all ranged attacks allocated to Models in Redloss' Unit by 1, to a minimum of 1. This does not affect attacks made by other enemy Units or subsequent Shooting Attacks. This Reaction cannot be used more than once per battle, even if Redloss later joins a different Unit."
           },
           {
             "name": "Relics of the Dreadwing",
             "id": "f3a1-700f-4a80-900f",
             "hidden": false,
-            "description": "When selecting Farith Redloss for an Army List, select exactly one weapon from Relics of the Dreadwing. Its points cost is added to Redloss' base cost. Redloss is equipped only with the selected weapon, not all three."
+            "description": "Relics of the Dreadwing\nTiming: When adding Farith Redloss to an Army List.\nEffect: Select exactly one ranged weapon from the Relics of the Dreadwing selection. Add its listed points cost to the Unit's cost. Redloss is equipped only with the selected weapon."
           }
         ],
         "selectionEntryGroups": [
@@ -12843,7 +13041,7 @@
                       },
                       {
                         "name": "Special Rules",
-                        "$text": "Poisoned (4+), Pinning (1), Ignores Cover",
+                        "$text": "Poisoned (4+), Pinning (1)",
                         "typeId": "5aad-137a-8ee2-63fd"
                       },
                       {
