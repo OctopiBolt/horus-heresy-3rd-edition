@@ -9,7 +9,7 @@
     "gameSystemId": "sys-9fe4-1dc3-b7c2-73cf",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 17,
+    "revision": 18,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -12251,13 +12251,7 @@
           {
             "name": "Oaths of the Deathwing",
             "id": "00ac-e03d-ad2a-bf2c",
-            "description": "At the start of each Assault Phase, if Holguin is part of a Unit composed entirely of Models with the Dark Angels Trait, choose one of the following oaths until the end of that phase: Sword of the Order – Holguin gains +1 Strength when making melee attacks; or Shield of the Order – reduce the Damage Characteristic of the first unsaved Wound allocated to any Model in Holguin's Unit this phase by 1, to a minimum of 1. This cannot stack with another Damage reduction on the same Wound. [Homebrew]",
-            "hidden": false
-          },
-          {
-            "name": "Gambit – Knight of Caliban",
-            "id": "00ac-e03e-ad2b-bf2d",
-            "description": "Challenge Gambit: When this Gambit is selected, choose ONE effect for the following Strike Step: Holguin gains +1 Initiative when making melee attacks; OR his opponent in the Challenge suffers -1 Initiative when making melee attacks (minimum 1). [Homebrew]",
+            "description": "At the start of each Assault Phase, if Holguin is part of a Unit composed entirely of Models with the Dark Angels Trait, choose one of the following oaths until the end of that phase: Sword of the Order – all Models in Holguin's Unit gain +1 Attack (Attacks Characteristic), including Holguin; or Shield of the Order – reduce the Damage Characteristic of the first unsaved Wound allocated to any Model in Holguin's Unit this phase by 1, to a minimum of 1. This cannot stack with another Damage reduction on the same Wound. [Homebrew]",
             "hidden": false
           }
         ]
@@ -12666,13 +12660,7 @@
           {
             "name": "Gambit – The Executioner's Sentence",
             "id": "00ac-e078-ad65-bf67",
-            "description": "Challenge Gambit: When this Gambit is selected, Redloss suffers -1 Initiative (minimum 1) for the following Strike Step. For that Strike Step only, the opposing Model in this Challenge worsens its Invulnerable Save by 1 (to a maximum of 6+) against Wounds inflicted by the Axe of Castigation. Models without an Invulnerable Save do not gain one. [Homebrew]",
-            "hidden": false
-          },
-          {
-            "name": "Dreadwing Exterminator",
-            "id": "00ac-e079-ad66-bf68",
-            "description": "At the start of your Shooting Phase, if Redloss is on the Battlefield, select one enemy Unit within 12\" of Redloss. Until the end of this Shooting Phase, that Unit suffers -1 Cool (minimum 1). Multiple uses of Dreadwing Exterminator do not stack. [Homebrew]",
+            "description": "Challenge Gambit: When this Gambit is selected, Redloss suffers -2 Attacks (to a minimum of 1) for the following Strike Step. For that Strike Step only, the opposing Model in this Challenge worsens its Invulnerable Save by 1 (to a maximum of 6+) against Wounds inflicted by the Axe of Castigation. Models without an Invulnerable Save do not gain one. [Homebrew]",
             "hidden": false
           }
         ]
