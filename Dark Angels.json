@@ -9,7 +9,7 @@
     "gameSystemId": "sys-9fe4-1dc3-b7c2-73cf",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 21,
+    "revision": 22,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -12277,9 +12277,9 @@
         ],
         "rules": [
           {
-            "name": "Oaths of the Deathwing",
+            "name": "Master of the Deathwing",
             "id": "00ac-e03d-ad2a-bf2c",
-            "description": "Oaths of the Deathwing\nTiming: At the start of each Assault Phase.\nCondition: Holguin is part of a Unit in which every Model has the Dark Angels Trait.\nEffect: Choose one of the following oaths. The chosen oath lasts until the end of that Assault Phase.\nSword of the Order: Each Model in Holguin's Unit, including Holguin, increases its Attacks Characteristic by 1.\nShield of the Order: Reduce the Damage Characteristic of the first unsaved Wound allocated to any Model in Holguin's Unit during this Assault Phase by 1 (to a minimum of 1). Do not combine this reduction with any other reduction to the same Wound.",
+            "description": "Master of the Deathwing\nTiming: At the start of each Assault Phase.\nCondition: Holguin is part of a Unit in which every Model has the Dark Angels Trait.\nEffect: Until the end of that Assault Phase, all Models in Holguin's Unit gain the Stubborn Special Rule. In addition, the first unsaved Wound allocated to each Model in that Unit during that Assault Phase has its Damage Characteristic reduced by 1, to a minimum of 1.\nRestriction: This Damage reduction cannot be combined with any other reduction applied to the same Wound.",
             "hidden": false
           }
         ]
