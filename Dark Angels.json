@@ -9,7 +9,7 @@
     "gameSystemId": "sys-9fe4-1dc3-b7c2-73cf",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 22,
+    "revision": 23,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -12279,7 +12279,7 @@
           {
             "name": "Master of the Deathwing",
             "id": "00ac-e03d-ad2a-bf2c",
-            "description": "Master of the Deathwing\nTiming: At the start of each Assault Phase.\nCondition: Holguin is part of a Unit in which every Model has the Dark Angels Trait.\nEffect: Until the end of that Assault Phase, all Models in Holguin's Unit gain the Stubborn Special Rule. In addition, the first unsaved Wound allocated to each Model in that Unit during that Assault Phase has its Damage Characteristic reduced by 1, to a minimum of 1.\nRestriction: This Damage reduction cannot be combined with any other reduction applied to the same Wound.",
+            "description": "Master of the Deathwing\nTiming: At the start of each Assault Phase.\nCondition: Holguin is part of a Unit in which every Model has the Dark Angels Trait.\nEffect: Count the number of Models in Holguin's Unit, including Holguin, at the start of this Assault Phase. Until the end of that Assault Phase, reduce the Damage Characteristic by 1 (to a minimum of 1) for the first number of unsaved Wounds allocated to any Models in that Unit equal to the number counted. These Wounds may be allocated to the same Model or different Models.\nRestriction: The Damage reduction cannot be combined with any other reduction applied to the same Wound. Once the counted number of unsaved Wounds has benefited from this rule, it has no further effect during that Assault Phase.",
             "hidden": false
           }
         ]
