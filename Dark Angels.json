@@ -11951,90 +11951,6 @@
                 "value": 1
               }
             ]
-          },
-          {
-            "name": "Frag grenades",
-            "id": "f3a2-8101-4a80-a101",
-            "hidden": false,
-            "import": true,
-            "targetId": "60e4-ca33-2e68-9afc",
-            "type": "selectionEntry",
-            "constraints": [
-              {
-                "id": "f3a2-8102-4a80-a102",
-                "field": "selections",
-                "includeChildSelections": false,
-                "scope": "parent",
-                "shared": true,
-                "type": "min",
-                "value": 1
-              },
-              {
-                "id": "f3a2-8103-4a80-a103",
-                "field": "selections",
-                "includeChildSelections": false,
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ]
-          },
-          {
-            "name": "Krak grenades",
-            "id": "f3a2-8104-4a80-a104",
-            "hidden": false,
-            "import": true,
-            "targetId": "fa20-82bc-c7de-9e97",
-            "type": "selectionEntry",
-            "constraints": [
-              {
-                "id": "f3a2-8105-4a80-a105",
-                "field": "selections",
-                "includeChildSelections": false,
-                "scope": "parent",
-                "shared": true,
-                "type": "min",
-                "value": 1
-              },
-              {
-                "id": "f3a2-8106-4a80-a106",
-                "field": "selections",
-                "includeChildSelections": false,
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ]
-          },
-          {
-            "name": "Melta bombs",
-            "id": "f3a2-8107-4a80-a107",
-            "hidden": false,
-            "import": true,
-            "targetId": "2eb4-687e-a515-ee3d",
-            "type": "selectionEntry",
-            "constraints": [
-              {
-                "id": "f3a2-8108-4a80-a108",
-                "field": "selections",
-                "includeChildSelections": false,
-                "scope": "parent",
-                "shared": true,
-                "type": "min",
-                "value": 1
-              },
-              {
-                "id": "f3a2-8109-4a80-a109",
-                "field": "selections",
-                "includeChildSelections": false,
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ]
           }
         ],
         "modifiers": [
@@ -12880,6 +12796,54 @@
                 ]
               }
             ]
+          },
+          {
+            "name": "Dreadbringer's Plate",
+            "id": "f4a1-b201-6e91-9a01",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "f4a1-b202-6e91-9a02",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "f4a1-b203-6e91-9a03",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Dreadbringer's Plate",
+                "id": "f4a1-b204-6e91-9a04",
+                "hidden": false,
+                "typeId": "5ec5-e0c3-1701-6f16",
+                "typeName": "Wargear",
+                "characteristics": [
+                  {
+                    "name": "Summary",
+                    "$text": "Relic artificer armour. Armour Save 2+; Invulnerable Save 4+. Grants the Dreadbringer's Protection special rule.",
+                    "typeId": "8e7d-a0ae-fd85-983c"
+                  },
+                  {
+                    "name": "Description",
+                    "$text": "The ancient armour of the Dreadwing's master provides an Armour Save of 2+ and an Invulnerable Save of 4+. Farith Redloss gains the Dreadbringer's Protection Special Rule.",
+                    "typeId": "9944-2f6d-d61b-03b5"
+                  }
+                ]
+              }
+            ]
           }
         ],
         "rules": [
@@ -12894,6 +12858,12 @@
             "id": "f3a1-700f-4a80-900f",
             "hidden": false,
             "description": "Relics of the Dreadwing\nTiming: When adding Farith Redloss to an Army List.\nEffect: Select exactly one ranged weapon from the Relics of the Dreadwing selection. Add its listed points cost to the Unit's cost. Redloss is equipped only with the selected weapon."
+          },
+          {
+            "name": "Dreadbringer's Protection",
+            "id": "f4a1-b205-6e91-9a05",
+            "hidden": false,
+            "description": "Dreadbringer's Protection\nTiming: When resolving a Shooting Attack against a Unit that includes Farith Redloss.\nCondition: The attack is made with a weapon that has one or more of the Melta, Phosphex, Rad or Flame Traits.\nEffect: All Models in Farith Redloss's Unit gain Feel No Pain (6+) against Wounds inflicted by that attack. This does not stack with other versions of Feel No Pain; use the best available value. The benefit applies only to qualifying Shooting Attacks."
           }
         ],
         "selectionEntryGroups": [
