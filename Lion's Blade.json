@@ -6,7 +6,7 @@
     "gameSystemId": "sys-9fe4-1dc3-b7c2-73cf",
     "gameSystemRevision": 55,
     "library": false,
-    "revision": 27,
+    "revision": 28,
     "type": "catalogue",
     "catalogueLinks": [
       {
@@ -4053,7 +4053,7 @@
                       {
                         "name": "SM",
                         "typeId": "4505-de6f-d4ae-6280",
-                        "$text": "+4"
+                        "$text": "+3"
                       },
                       {
                         "name": "AP",
@@ -4278,7 +4278,7 @@
             "name": "Advanced Reaction – Overloaded Aegis",
             "id": "a9c0-7a12-2026-002b",
             "hidden": false,
-            "description": "Reaction Cost: 2 Reaction Points.\nTiming: Once per Battle Round, when an enemy Shooting Attack targets the Unit containing Aurelios Varcon, before Hit Tests are made.\nEffect: All Models in Varcon's Unit gain Shrouded (4+) against that Shooting Attack until it is fully resolved. Count every successful Hit inflicted on that Unit by the attack, regardless of Wound Tests, Saving Throws or whether Shrouded Tests are required. After resolving the attack, if Varcon is still on the battlefield, roll one D6 for every full three Hits. For each result of 1 or 2, allocate one Wound with AP 2 and Damage 1 to Varcon himself. Normal eligible Saving Throws and Damage Mitigation Tests apply, but Shrouded (4+) granted by this Reaction does not apply to these Wounds. On 3–6, nothing happens."
+            "description": "Reaction Cost: 2 Reaction Points.\nTiming: Once per Battle, when an enemy Shooting Attack targets the Unit containing Aurelios Varcon, before Hit Tests are made.\nEffect: All Models in Varcon's Unit gain Shrouded (4+) against that Shooting Attack until it is fully resolved. Count every successful Hit inflicted on that Unit by the attack, regardless of Wound Tests, Saving Throws or whether Shrouded Tests are required. After resolving the attack, if Varcon is still on the battlefield, roll one D6 for every full three Hits. For each result of 1 or 2, allocate one Wound with AP 2 and Damage 1 to Varcon himself. Normal eligible Saving Throws and Damage Mitigation Tests apply, but Shrouded (4+) granted by this Reaction does not apply to these Wounds. On 3–6, nothing happens."
           },
           {
             "name": "Shield Bash",
@@ -4290,7 +4290,7 @@
             "name": "Gambit – The Last Bastion",
             "id": "a9c0-7a12-2026-0039",
             "hidden": false,
-            "description": "Timing: When selecting Gambits for a Challenge.\nEffect: The opposing Model automatically gains Challenge Advantage regardless of the Focus Roll, and Varcon always resolves his attacks second. Until the end of the following Strike Step, Varcon suffers -2 Attacks (minimum 1), gains +2 Toughness, and increases the Damage of attacks made with Dominus Aeternum by 1."
+            "description": "Timing: When selecting Gambits for a Challenge. This Gambit may only be selected once per Challenge.\nEffect: The opposing Model automatically gains Challenge Advantage regardless of the Focus Roll, and Varcon always resolves his attacks second. Until the end of the following Strike Step, Varcon suffers -2 Attacks (minimum 1), gains +2 Toughness, and increases the Damage of attacks made with Dominus Aeternum by 1."
           },
           {
             "name": "Saturnine Retinue",
