@@ -6,7 +6,7 @@
     "gameSystemId": "sys-9fe4-1dc3-b7c2-73cf",
     "gameSystemRevision": 55,
     "library": false,
-    "revision": 26,
+    "revision": 27,
     "type": "catalogue",
     "catalogueLinks": [
       {
@@ -3958,6 +3958,50 @@
                     "typeId": "a951-a772-7ce0-0b64"
                   }
                 ]
+              },
+              {
+                "name": "Aegis of the Red Oath – Shield Bash",
+                "id": "a9c0-7a12-2026-0040",
+                "hidden": false,
+                "typeId": "3587-6dcd-005c-c263",
+                "typeName": "Melee Weapon",
+                "characteristics": [
+                  {
+                    "name": "IM",
+                    "typeId": "6eec-4093-f946-1014",
+                    "$text": "I"
+                  },
+                  {
+                    "name": "AM",
+                    "typeId": "03d0-6094-84f0-e27e",
+                    "$text": "2"
+                  },
+                  {
+                    "name": "SM",
+                    "typeId": "4505-de6f-d4ae-6280",
+                    "$text": "+2"
+                  },
+                  {
+                    "name": "AP",
+                    "typeId": "a014-126b-3b7b-27e8",
+                    "$text": "4"
+                  },
+                  {
+                    "name": "D",
+                    "typeId": "6a9d-4feb-065a-33e7",
+                    "$text": "1"
+                  },
+                  {
+                    "name": "Special Rules",
+                    "typeId": "ebe0-7b28-b40c-694e",
+                    "$text": "Stun (2), Shield Bash"
+                  },
+                  {
+                    "name": "Traits",
+                    "typeId": "76e3-c188-bc65-3467",
+                    "$text": "-"
+                  }
+                ]
               }
             ],
             "selectionEntries": [
@@ -4146,60 +4190,8 @@
                     "value": 1
                   }
                 ],
-                "profiles": [
-                  {
-                    "name": "Aegis of the Red Oath – Shield Bash",
-                    "id": "a9c0-7a12-2026-0040",
-                    "hidden": false,
-                    "typeId": "3587-6dcd-005c-c263",
-                    "typeName": "Melee Weapon",
-                    "characteristics": [
-                      {
-                        "name": "IM",
-                        "typeId": "6eec-4093-f946-1014",
-                        "$text": "I"
-                      },
-                      {
-                        "name": "AM",
-                        "typeId": "03d0-6094-84f0-e27e",
-                        "$text": "2"
-                      },
-                      {
-                        "name": "SM",
-                        "typeId": "4505-de6f-d4ae-6280",
-                        "$text": "+2"
-                      },
-                      {
-                        "name": "AP",
-                        "typeId": "a014-126b-3b7b-27e8",
-                        "$text": "4"
-                      },
-                      {
-                        "name": "D",
-                        "typeId": "6a9d-4feb-065a-33e7",
-                        "$text": "1"
-                      },
-                      {
-                        "name": "Special Rules",
-                        "typeId": "ebe0-7b28-b40c-694e",
-                        "$text": "Stun (2), Shield Bash"
-                      },
-                      {
-                        "name": "Traits",
-                        "typeId": "76e3-c188-bc65-3467",
-                        "$text": "-"
-                      }
-                    ]
-                  }
-                ],
-                "rules": [
-                  {
-                    "name": "Shield Bash",
-                    "id": "a9c0-7a12-2026-0041",
-                    "hidden": false,
-                    "description": "Timing: Once in a Player Turn in which Aurelios Varcon has completed a successful Charge, before resolving any of his Melee Attacks, declare whether he will use Shield Bash. He must have at least two attacks available from his modified Attacks Characteristic (before any weapon-specific bonus attacks). If declared, allocate exactly two of those attacks to the Aegis of the Red Oath – Shield Bash profile, resolving them at his unmodified Initiative Modifier (I), subject to the normal rules for Challenges. Resolve all remaining attacks with Dominus Aeternum – Relic Strike at its own Initiative Modifier. Varcon cannot use Colossal Strike in that Player Turn if he uses Shield Bash. Any weapon-specific bonus attacks from Relic Strike apply only to that sword profile. These are not additional attacks.\nStun (2): For the purposes of this melee profile, if at least one Shield Bash attack hits an enemy Unit, that Unit must make a Cool Check with a -2 modifier to Cool in the Morale Sub-Phase of the same Player Turn, as for Stun (2) from a Shooting Attack. If failed, the Unit gains the Stunned Status, subject to normal eligibility and non-stacking rules for Stun (X). This applies even if the Shield Bash inflicts no wounds or Damage."
-                  }
-                ],
+                "profiles": [],
+                "rules": [],
                 "infoLinks": []
               },
               {
@@ -4287,6 +4279,12 @@
             "id": "a9c0-7a12-2026-002b",
             "hidden": false,
             "description": "Reaction Cost: 2 Reaction Points.\nTiming: Once per Battle Round, when an enemy Shooting Attack targets the Unit containing Aurelios Varcon, before Hit Tests are made.\nEffect: All Models in Varcon's Unit gain Shrouded (4+) against that Shooting Attack until it is fully resolved. Count every successful Hit inflicted on that Unit by the attack, regardless of Wound Tests, Saving Throws or whether Shrouded Tests are required. After resolving the attack, if Varcon is still on the battlefield, roll one D6 for every full three Hits. For each result of 1 or 2, allocate one Wound with AP 2 and Damage 1 to Varcon himself. Normal eligible Saving Throws and Damage Mitigation Tests apply, but Shrouded (4+) granted by this Reaction does not apply to these Wounds. On 3–6, nothing happens."
+          },
+          {
+            "name": "Shield Bash",
+            "id": "a9c0-7a12-2026-0041",
+            "hidden": false,
+            "description": "Timing: Once in a Player Turn in which Aurelios Varcon has completed a successful Charge, before resolving any of his Melee Attacks, declare whether he will use Shield Bash. He must have at least two attacks available from his modified Attacks Characteristic (before any weapon-specific bonus attacks). If declared, allocate exactly two of those attacks to the Aegis of the Red Oath – Shield Bash profile, resolving them at his unmodified Initiative Modifier (I), subject to the normal rules for Challenges. Resolve all remaining attacks with Dominus Aeternum – Relic Strike at its own Initiative Modifier. Varcon cannot use Colossal Strike in that Player Turn if he uses Shield Bash. Any weapon-specific bonus attacks from Relic Strike apply only to that sword profile. These are not additional attacks.\nStun (2): For the purposes of this melee profile, if at least one Shield Bash attack hits an enemy Unit, that Unit must make a Cool Check with a -2 modifier to Cool in the Morale Sub-Phase of the same Player Turn, as for Stun (2) from a Shooting Attack. If failed, the Unit gains the Stunned Status, subject to normal eligibility and non-stacking rules for Stun (X). This applies even if the Shield Bash inflicts no wounds or Damage."
           },
           {
             "name": "Gambit – The Last Bastion",
