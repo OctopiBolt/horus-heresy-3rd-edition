@@ -6,7 +6,7 @@
     "gameSystemId": "sys-9fe4-1dc3-b7c2-73cf",
     "gameSystemRevision": 55,
     "library": false,
-    "revision": 35,
+    "revision": 36,
     "type": "catalogue",
     "catalogueLinks": [
       {
@@ -1527,7 +1527,7 @@
             "name": "Ensis Spei",
             "id": "lb-ensis-spei-prof-0001",
             "hidden": false,
-            "typeId": "c24d-2a9a-6e9f-59ff",
+            "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
               {
@@ -1677,7 +1677,7 @@
             "name": "Spes Aeterna",
             "id": "lb-spes-aeterna-prof-0001",
             "hidden": false,
-            "typeId": "c24d-2a9a-6e9f-59ff",
+            "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
               {
@@ -2940,7 +2940,7 @@
             "name": "Ensis Spei",
             "id": "lb-ensis-spei-prof-0001",
             "hidden": false,
-            "typeId": "c24d-2a9a-6e9f-59ff",
+            "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
               {
@@ -2993,7 +2993,7 @@
             "name": "Spes Aeterna",
             "id": "lb-spes-aeterna-prof-0001",
             "hidden": false,
-            "typeId": "c24d-2a9a-6e9f-59ff",
+            "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
               {
@@ -3046,7 +3046,7 @@
             "name": "Ensis Transitus",
             "id": "lb-ensis-transitus-prof-0001",
             "hidden": false,
-            "typeId": "c24d-2a9a-6e9f-59ff",
+            "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
               {
@@ -4086,7 +4086,7 @@
             "name": "Ensis Transitus",
             "id": "lb-ensis-transitus-global-prof-0001",
             "hidden": false,
-            "typeId": "c24d-2a9a-6e9f-59ff",
+            "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
               {
@@ -7215,7 +7215,7 @@
             "name": "Regnum-pattern Saturnine Greatblade",
             "id": "1bcd-2026-1212-0002",
             "hidden": false,
-            "typeId": "c24d-2a9a-6e9f-59ff",
+            "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
               {
@@ -7300,7 +7300,7 @@
             "name": "Ruina-pattern Saturnine Judgement Hammer",
             "id": "1bcd-2026-1212-0004",
             "hidden": false,
-            "typeId": "c24d-2a9a-6e9f-59ff",
+            "typeId": "3587-6dcd-005c-c263",
             "typeName": "Melee Weapon",
             "characteristics": [
               {
