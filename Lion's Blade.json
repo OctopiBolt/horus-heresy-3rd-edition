@@ -6,7 +6,7 @@
     "gameSystemId": "sys-9fe4-1dc3-b7c2-73cf",
     "gameSystemRevision": 55,
     "library": false,
-    "revision": 30,
+    "revision": 31,
     "type": "catalogue",
     "catalogueLinks": [
       {
@@ -456,7 +456,7 @@
           {
             "name": "IM",
             "typeId": "6eec-4093-f946-1014",
-            "$text": "I"
+            "$text": "-1"
           },
           {
             "name": "AM",
@@ -466,7 +466,7 @@
           {
             "name": "SM",
             "typeId": "4505-de6f-d4ae-6280",
-            "$text": "+1"
+            "$text": "+2"
           },
           {
             "name": "AP",
@@ -481,12 +481,12 @@
           {
             "name": "Special Rules",
             "typeId": "ebe0-7b28-b40c-694e",
-            "$text": "Shock (Pinning, Stunned, Suppressed)"
+            "$text": "Breaching (5+), Shred (5+)"
           },
           {
             "name": "Traits",
             "typeId": "76e3-c188-bc65-3467",
-            "$text": "-"
+            "$text": "Power"
           }
         ]
       },
@@ -5306,17 +5306,32 @@
             ]
           },
           {
-            "name": "Shock (X)",
+            "name": "Breaching (X)",
             "id": "b6e1-12c0-2026-0059",
             "hidden": false,
-            "targetId": "c6fd-28d0-3f80-672c",
+            "targetId": "b094-0b64-eb57-aed6",
             "type": "rule",
-            "comment": "Pinning, Stunned, Suppressed",
+            "comment": "5+",
             "modifiers": [
               {
                 "field": "name",
                 "type": "set",
-                "value": "Shock (Pinning, Stunned, Suppressed)"
+                "value": "Breaching (5+)"
+              }
+            ]
+          },
+          {
+            "name": "Shred (X)",
+            "id": "b6e1-12c0-2026-005f",
+            "hidden": false,
+            "targetId": "d01e-f96b-b5c1-8fb1",
+            "type": "rule",
+            "comment": "5+",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Shred (5+)"
               }
             ]
           },
