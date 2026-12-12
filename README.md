@@ -18,9 +18,9 @@ Unit costs and mandatory models are defined within shared selection entries. Roo
 - Avoid duplicating rules or adding unnecessary notes to unit descriptions.
 - Validate catalogue references and selections after making changes.
 
-## Dark Angels
+## Homebrew
 
-The Dark Angels catalogue contains additional profiles for Holguin and Farith Redloss. These entries are custom adaptations for Third Edition and are not official rules.
+This branch contains Lion's Blade and Knight Dominus custom profiles. Holguin and Farith Redloss are maintained separately in the `redloss-holguin` branch.
 
 ## Upstream project
 
