@@ -6,7 +6,7 @@
     "gameSystemId": "sys-9fe4-1dc3-b7c2-73cf",
     "gameSystemRevision": 55,
     "library": false,
-    "revision": 34,
+    "revision": 35,
     "type": "catalogue",
     "catalogueLinks": [
       {
@@ -722,7 +722,7 @@
         "name": "Crimson Covenant",
         "id": "1bcd-2026-1212-0007",
         "hidden": false,
-        "description": "Only one Legacy Wardens unit may be included in an army, and only if Aurelios Varcon is included. Varcon must begin the battle joined to this unit and may not voluntarily leave it. No other character may join it."
+        "description": "Only one Legacy Wardens unit may be included in an army, and only if Aurelios Varcon is included. Varcon must begin the battle joined to this unit and may not voluntarily leave it. No other character may join it. The Warden-Prime may take a Legion standard for +20 points only if equipped with a Regnum-pattern Saturnine Greatblade; a Warden-Prime with a Legion standard cannot take a Ruina-pattern Saturnine Judgement Hammer."
       },
       {
         "name": "Disciplines of the Crimson Lion",
@@ -7255,6 +7255,38 @@
               }
             ]
           }
+        ],
+        "infoLinks": [
+          {
+            "name": "Reaping Blow (X)",
+            "id": "1bd0-2026-1212-0009",
+            "hidden": false,
+            "targetId": "951f-eee4-02b7-b014",
+            "type": "rule",
+            "comment": "1",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Reaping Blow (1)"
+              }
+            ]
+          },
+          {
+            "name": "Impact (X)",
+            "id": "1bd0-2026-1212-000a",
+            "hidden": false,
+            "targetId": "6ead-c31c-ab09-2f8c",
+            "type": "rule",
+            "comment": "S",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Impact (S)"
+              }
+            ]
+          }
         ]
       },
       {
@@ -7358,6 +7390,38 @@
                 "name": "Traits",
                 "$text": "Assault, Plasma",
                 "typeId": "1247-79d2-6cc1-8a03"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Breaching (X)",
+            "id": "1bd0-2026-1212-000b",
+            "hidden": false,
+            "targetId": "b094-0b64-eb57-aed6",
+            "type": "rule",
+            "comment": "4+",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Breaching (4+)"
+              }
+            ]
+          },
+          {
+            "name": "Overload (X)",
+            "id": "1bd0-2026-1212-000c",
+            "hidden": false,
+            "targetId": "1d3a-d1e2-871a-63ae",
+            "type": "rule",
+            "comment": "1",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Overload (1)"
               }
             ]
           }
@@ -7511,13 +7575,6 @@
             "type": "model",
             "categoryLinks": [
               {
-                "name": "Sergeant Model Sub-Type",
-                "id": "1bcd-2026-1212-0021",
-                "hidden": false,
-                "primary": false,
-                "targetId": "8045-89a4-76d4-fcef"
-              },
-              {
                 "name": "Champion Model Sub-Type",
                 "id": "1bcd-2026-1212-0022",
                 "hidden": false,
@@ -7574,7 +7631,7 @@
                 "characteristics": [
                   {
                     "name": "Type",
-                    "$text": "Infantry (Sergeant, Champion, Heavy)",
+                    "$text": "Infantry (Champion, Heavy)",
                     "typeId": "50fc-9241-d4a2-045b"
                   },
                   {
@@ -7735,7 +7792,7 @@
             ],
             "selectionEntryGroups": [
               {
-                "name": "Melee weapon",
+                "name": "Warden-Prime weapon and standard",
                 "id": "1bcd-2026-1212-0031",
                 "hidden": false,
                 "defaultSelectionEntryId": "1bcd-2026-1212-001c",
@@ -7798,6 +7855,88 @@
                         "name": "Point(s)",
                         "typeId": "9893-c379-920b-8982",
                         "value": 15
+                      }
+                    ]
+                  }
+                ],
+                "selectionEntries": [
+                  {
+                    "name": "Regnum Greatblade and Legion standard",
+                    "id": "1bd0-2026-1212-0001",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "constraints": [
+                      {
+                        "id": "1bd0-2026-1212-0002",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ],
+                    "costs": [
+                      {
+                        "name": "Point(s)",
+                        "typeId": "9893-c379-920b-8982",
+                        "value": 20
+                      }
+                    ],
+                    "entryLinks": [
+                      {
+                        "name": "Regnum-pattern Saturnine Greatblade",
+                        "id": "1bd0-2026-1212-0003",
+                        "hidden": false,
+                        "import": true,
+                        "type": "selectionEntry",
+                        "targetId": "1bcd-2026-1212-0001",
+                        "defaultAmount": 1,
+                        "constraints": [
+                          {
+                            "id": "1bd0-2026-1212-0004",
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "min",
+                            "value": 1
+                          },
+                          {
+                            "id": "1bd0-2026-1212-0005",
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "max",
+                            "value": 1
+                          }
+                        ]
+                      },
+                      {
+                        "name": "Legion standard",
+                        "id": "1bd0-2026-1212-0006",
+                        "hidden": false,
+                        "import": true,
+                        "type": "selectionEntry",
+                        "targetId": "df7f-540b-00d5-1d82",
+                        "defaultAmount": 1,
+                        "constraints": [
+                          {
+                            "id": "1bd0-2026-1212-0007",
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "min",
+                            "value": 1
+                          },
+                          {
+                            "id": "1bd0-2026-1212-0008",
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "max",
+                            "value": 1
+                          }
+                        ]
                       }
                     ]
                   }
@@ -8182,6 +8321,23 @@
                     "name": "Point(s)",
                     "typeId": "9893-c379-920b-8982",
                     "value": 0
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Hatred (X)",
+                    "id": "1bd0-2026-1212-000d",
+                    "hidden": false,
+                    "targetId": "0612-95d5-46ae-c5ee",
+                    "type": "rule",
+                    "comment": "Traitor",
+                    "modifiers": [
+                      {
+                        "field": "name",
+                        "type": "set",
+                        "value": "Hatred (Traitor)"
+                      }
+                    ]
                   }
                 ]
               }
