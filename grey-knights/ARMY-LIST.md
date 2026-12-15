@@ -1,6 +1,6 @@
 # Grey Knights — Liber Titan (homebrew HH3.0)
 
-Version 0.6. Separate faction catalogue: [Grey Knights.json](../Grey%20Knights.json). Strike Squad and Interceptor Squad have approved profiles and are implemented. The remaining entries are a design roadmap, not playable entries yet.
+Version 0.7. Separate faction catalogue: [Grey Knights.json](../Grey%20Knights.json). Strike Squad, Interceptor Squad and Purgation Squad have approved profiles and are implemented. The remaining entries are a design roadmap, not playable entries yet.
 
 | Role | Unit | Status |
 |---|---|---|
@@ -26,7 +26,7 @@ Version 0.6. Separate faction catalogue: [Grey Knights.json](../Grey%20Knights.j
 | Elites | Veteran Terminator Squad | Planned |
 | Elites | Veteran Purgation Squad | Planned |
 | Heavy Assault | Brotherhood Terminator Squad | Planned |
-| Support | Purgation Squad | Planned |
+| Support | Purgation Squad | Implemented v0.1 |
 | War-engine | Grey Knights Dreadnought | Planned |
 | War-engine | Nemesis Dreadknight | Planned |
 | Heavy Transport | Land Raider | Planned |
@@ -48,3 +48,11 @@ Strike Squad: 180 pts for Justicar + 4 Knights; additional Knights 35 each. Exac
 - Justicar: Force Sword or Falchions free, Halberd +5, Daemon Hammer +15. Ordinary Interceptor: Sword or Falchions free, Halberd +5, Warding Staff +10 (1 per 5), Incinerator + Dagger +20 (2 per 5, replaces both weapons). No Greatsword or Heavy Psy-lance.
 - Incinerator: Template / FP1 / RS6 / AP4 / D1; Template, Panic (1), Breaching (6+), Consecrated Flame; Flame trait.
 - Choose exactly one power: Aegis of Titan (free, optional), Hammerhand (free), Astral Aim (+5), Sanctuary (+10), Quicksilver (+10, WP -2, +1 I in own Assault Phase), Psybolt Ammunition (+25). No separate teleportation power selection.
+
+## Purgation Squad v0.1 — catalogue revision 7
+- Support: 175 pts for Justicar and four Purgators; +30 pts per extra Purgator, maximum ten. Justicar WS5 BS5 A2; Purgator WS4 BS4 A1. No Line or Vanguard.
+- Relentless Purification: count as Stationary for weapon-rule bonuses; does not override Tactical Status or compulsory Snap Shots.
+- Sword or Warding Staff free; Justicar may take Navigator Staff +30 (WP -2, +1 BS to unit for Shooting Phase). Four special ranged weapons per full five models, shared limit: Incinerator +5, Psilencer +10, Psycannon +20. Retain melee weapon.
+- Psycannon 36 inches: sustained FP3 RS7 AP4 D1, Breaching (4+), Shred (4+); focused FP1 RS10 AP2 D1, Armourbane, Ordnance (D), Overload (1).
+- Mandatory Aegis of Titan; optional one additional power: Hammerhand +5, Sanctuary +15, Psybolt Ammunition +30, Ethereal Advance +20, Ætheric Translocation +5. See catalogue for full effects.
+- New Recruit runtime validation of shared weapon limit and detachment availability remains pending.
