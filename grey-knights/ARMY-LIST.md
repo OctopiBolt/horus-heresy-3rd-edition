@@ -1,6 +1,6 @@
 # Grey Knights — Liber Titan (homebrew HH3.0)
 
-Version 0.13. Separate faction catalogue: [Grey Knights.json](../Grey%20Knights.json). Strike Squad, Interceptor Squad, Purgation Squad, Sanctic Breacher Squad, Brotherhood Terminator Squad Paladin Squad and Lord Paragon have approved profiles and are implemented. The remaining entries are a design roadmap, not playable entries yet.
+Version 0.14. Separate faction catalogue: [Grey Knights.json](../Grey%20Knights.json). Strike Squad, Interceptor Squad, Purgation Squad, Sanctic Breacher Squad, Brotherhood Terminator Squad Paladin Squad and Lord Paragon have approved profiles and are implemented. The remaining entries are a design roadmap, not playable entries yet.
 
 | Role | Unit | Status |
 |---|---|---|
@@ -21,7 +21,7 @@ Version 0.13. Separate faction catalogue: [Grey Knights.json](../Grey%20Knights.
 | Troops | Interceptor Squad | Implemented v0.2 |
 | Troops | Sanctic Breacher Squad | Implemented v0.1 |
 | Elites | Paladin Squad | Implemented v0.4 |
-| Elites | Purifier Squad | Planned |
+| Elites | Purifier Squad | Implemented v0.4 |
 | Elites | Veteran Strike Squad | Planned |
 | Elites | Veteran Interceptor Squad | Planned |
 | Elites | Veteran Terminator Squad | Planned |
@@ -103,3 +103,10 @@ Strike Squad: 180 pts for Justicar + 4 Knights; additional Knights 35 each. Exac
 - Exactly one loadout: no relic (normal melee and ranged choices); Aegis of the First Paladin +30 (normal melee choice, no Combi-bolter or special/heavy ranged weapon); Terminus +50 (additional melee weapon, retains normal melee choice and mandatory Combi-bolter, no special/heavy ranged weapon).
 - Edict of Annihilation remains innate in all three loadouts. No simultaneous relics. Normal melee weapon selection rules apply; no custom extra attack for carrying two weapons.
 - These restrictions supersede the earlier relic descriptions. Runtime New Recruit validation remains pending.
+
+## Catalogue revision 14 — Purifiers and Paladin weapons
+- Purifier Squad v0.4: Elites, 270 pts for Knight of the Flame and four Purifiers; +50 per additional model, maximum ten. Maximum three squads per roster; no Prime Status. Vanguard (1), Fearless, Purifying Brotherhood, Flame of Conviction. Combi-bolters only. No special/heavy ranged weapons.
+- Purifier Blade: IM I AM A SM+1 AP3 D1; Breaching (4+), Shred (4+), Purifying Cascade (4), Sanctic Bane. Heavy Purifier Blade +20 for Knight of the Flame only: IM-1 AM A SM+3 AP2 D2, Purifying Cascade (5), Sanctic Bane. Cascade generates one non-recursive automatic hit at listed strength, AP-, D1 per enemy model destroyed by the weapon.
+- Innate Cleansing Flame (WP-2, one RS5 AP4 D1 hit per surviving model, range 8 inches, Breaching 5+, Shred 5+, Sanctic Bane), Aegis of Purity (WP-3, SAV2+ and FNP5+ until next own Player Turn). Up to one additional power: Sanctified Blades +15 WP-2 +1 melee S; Purifying Nova +25 WP-3 D6 hits per enemy unit within 6 inches; Incandescent Wrath +25 WP-3 ranged Deflagrate; Soulfire of Titan +45 WP-4 enemy melee INV worsens one step, 6+ lost.
+- Paladin Greatsword now IM-1, Duellist's Edge (1), Sanctic Bane, no Shred. Paladin Halberd loses Shred and retains Sanctic Bane. Paladin Daemon Hammer now IM-3. Other stats, prices and equipment restrictions unchanged. Terminus remains exclusive to Lord Paragon.
+- Runtime verification in New Recruit remains pending; some rules (including Fearless and Duellist's Edge) are represented by text rather than linked core rules.
