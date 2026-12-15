@@ -1,6 +1,6 @@
 # Grey Knights — Liber Titan (homebrew HH3.0)
 
-Version 0.5. Separate faction catalogue: [Grey Knights.json](../Grey%20Knights.json). Only Strike Squad has an approved profile. The following army list is a design roadmap, not playable entries yet.
+Version 0.6. Separate faction catalogue: [Grey Knights.json](../Grey%20Knights.json). Strike Squad and Interceptor Squad have approved profiles and are implemented. The remaining entries are a design roadmap, not playable entries yet.
 
 | Role | Unit | Status |
 |---|---|---|
@@ -18,7 +18,7 @@ Version 0.5. Separate faction catalogue: [Grey Knights.json](../Grey%20Knights.j
 | Command | Chaplain (power armour) | Planned |
 | Command | Chaplain (Terminator armour) | Planned |
 | Troops | Strike Squad | Implemented v0.5 |
-| Troops | Interceptor Squad | Planned |
+| Troops | Interceptor Squad | Implemented v0.2 |
 | Elites | Paladin Squad | Planned |
 | Elites | Purifier Squad | Planned |
 | Elites | Veteran Strike Squad | Planned |
@@ -41,3 +41,10 @@ Strike Squad: 180 pts for Justicar + 4 Knights; additional Knights 35 each. Exac
 - The Justicar is ordered first. The Psychic powers group includes mandatory Aegis of Titan and a choice of exactly one of the six additional powers at their existing costs.
 - No inherent Deep Strike. Selecting Ætheric Translocation or Gate of Infinity grants Deep Strike to all models; standard reserve deployment is separate from the on-field psychic teleport. Other powers do not grant Deep Strike.
 - Native unit-scoped per-five constraints replace the earlier custom errors. In-app behavior still needs verification.
+
+## Interceptor Squad v0.2 — implemented in catalogue revision 6
+- Troops: 210 points for one Justicar and four Interceptors; +40 points per extra Interceptor, maximum ten models. Stats identical to Strike Squad. Vanguard (1), Deep Strike and Ætheric Shunt are built in; no Line.
+- Ætheric Shunt: Rapid WP -1, scatter D6+2"; Focused WP -3, scatter D3+1". Replaces movement; no charge afterwards. See full catalogue rule for timing, placement, failure, Intercept and army-wide limit.
+- Justicar: Force Sword or Falchions free, Halberd +5, Daemon Hammer +15. Ordinary Interceptor: Sword or Falchions free, Halberd +5, Warding Staff +10 (1 per 5), Incinerator + Dagger +20 (2 per 5, replaces both weapons). No Greatsword or Heavy Psy-lance.
+- Incinerator: Template / FP1 / RS6 / AP4 / D1; Template, Panic (1), Breaching (6+), Consecrated Flame; Flame trait.
+- Choose exactly one power: Aegis of Titan (free, optional), Hammerhand (free), Astral Aim (+5), Sanctuary (+10), Quicksilver (+10, WP -2, +1 I in own Assault Phase), Psybolt Ammunition (+25). No separate teleportation power selection.
