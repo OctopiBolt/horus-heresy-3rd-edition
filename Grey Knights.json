@@ -6,7 +6,7 @@
     "gameSystemId": "sys-9fe4-1dc3-b7c2-73cf",
     "gameSystemRevision": 57,
     "library": false,
-    "revision": 3,
+    "revision": 4,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "authorName": "OctopiBolt - Grey Knights Homebrew",
@@ -50,13 +50,27 @@
         "name": "Heavy Psy-lance allowance",
         "id": "9c03-6b71-0003-a913",
         "hidden": true
+      },
+      {
+        "name": "Grey Knights",
+        "id": "9c03-6b71-ff01-a913",
+        "hidden": false,
+        "infoLinks": [
+          {
+            "name": "Psychic Brotherhood",
+            "id": "9c03-6b71-ff02-a913",
+            "targetId": "9c03-6b71-0004-a913",
+            "type": "rule",
+            "hidden": false
+          }
+        ]
       }
     ],
     "rules": [
       {
-        "name": "Psychic Brotherhood (Grey Knights faction rule)",
+        "name": "Psychic Brotherhood",
         "id": "9c03-6b71-0004-a913",
-        "description": "Grey Knights Psykers gain +1 WP on Manifestation or Resistance Checks if at least five other friendly Grey Knights Psyker models are within 12\" of the Focus. Models in the same or other units count; models in reserve, embarked or Routed do not. Maximum +1 WP from this rule; cumulative with other bonuses.",
+        "description": "Faction Special Rule — Grey Knights. All friendly models with both the Grey Knights and Psyker Traits are part of the Psychic Brotherhood, regardless of their unit. When such a model makes a Manifestation Check or Resistance Check, add +1 to its WP if at least five other friendly models with both Traits are within 12\" of it. Models in the same or other units count; models in reserve, embarked or Routed do not. Maximum +1 WP from this rule; cumulative with other bonuses. This is an army-wide rule, not a Strike Squad upgrade.",
         "hidden": false
       }
     ],
@@ -1753,13 +1767,6 @@
         ],
         "infoLinks": [
           {
-            "name": "Psychic Brotherhood (Grey Knights faction rule)",
-            "id": "9c03-6b71-00d0-a913",
-            "targetId": "9c03-6b71-0004-a913",
-            "type": "rule",
-            "hidden": false
-          },
-          {
             "name": "Sanctic Discipline",
             "id": "9c03-6b71-00d1-a913",
             "targetId": "9c03-6b71-0007-a913",
@@ -2557,6 +2564,12 @@
             "id": "9c03-6b71-00da-a913",
             "targetId": "88e6-d373-4152-0dd8",
             "primary": true
+          },
+          {
+            "name": "Grey Knights",
+            "id": "9c03-6b71-ff03-a913",
+            "targetId": "9c03-6b71-ff01-a913",
+            "primary": false
           }
         ]
       }
