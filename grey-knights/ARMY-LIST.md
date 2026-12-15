@@ -1,6 +1,6 @@
 # Grey Knights — Liber Titan (homebrew HH3.0)
 
-Version 0.8. Separate faction catalogue: [Grey Knights.json](../Grey%20Knights.json). Strike Squad, Interceptor Squad, Purgation Squad and Sanctic Breacher Squad have approved profiles and are implemented. The remaining entries are a design roadmap, not playable entries yet.
+Version 0.9. Separate faction catalogue: [Grey Knights.json](../Grey%20Knights.json). Strike Squad, Interceptor Squad, Purgation Squad Sanctic Breacher Squad and Brotherhood Terminator Squad have approved profiles and are implemented. The remaining entries are a design roadmap, not playable entries yet.
 
 | Role | Unit | Status |
 |---|---|---|
@@ -26,7 +26,7 @@ Version 0.8. Separate faction catalogue: [Grey Knights.json](../Grey%20Knights.j
 | Elites | Veteran Interceptor Squad | Planned |
 | Elites | Veteran Terminator Squad | Planned |
 | Elites | Veteran Purgation Squad | Planned |
-| Heavy Assault | Brotherhood Terminator Squad | Planned |
+| Support | Brotherhood Terminator Squad | Implemented v0.3 |
 | Support | Purgation Squad | Implemented v0.1 |
 | War-engine | Grey Knights Dreadnought | Planned |
 | War-engine | Nemesis Dreadknight | Planned |
@@ -64,3 +64,11 @@ Strike Squad: 180 pts for Justicar + 4 Knights; additional Knights 35 each. Exac
 - Bulwark Greatsword: IM I, AM A, SM +2, AP3, D1; Breaching (4+), Shred (4+), Duellist's Edge (1), Sanctic Bane.
 - Mandatory Sanctic Bulwark (WP -2, 5++ until next own Player Turn). Up to one additional power: Aegis of Titan +5, Hammerhand free, Ætheric Translocation +10, Righteous Fury +15 (WP -3, +1 A), Unyielding Aegis +35 (WP -4, Eternal Warrior (1)), Psychic Deflection free (WP -1, enemy ranged RS -1). Full timing in catalogue.
 - New Recruit runtime validation of shared equipment limits and detachment visibility remains pending.
+
+## Brotherhood Terminator Squad v0.3 — catalogue revision 9
+- Support (the game system has no separate Heavy Support category): 325 pts for Justicar and four Terminators; +60 pts per additional Terminator, maximum ten. M6 WS5 BS4 S4 T5 W2 I4 A3 LD9 CL9 WP8 IN7 SAV2+ INV4+; Justicar BS5 A4 WP9 IN8. Infantry, no Heavy Sub-Type, Rush permitted. Deep Strike, Vanguard (1), Indomitable Brotherhood.
+- Sword, Halberd and Falchions free; Daemon Hammer +10 without quantity limit. Justicar may take Nemesis Greatsword +15. No Warding Staff except Apothecary.
+- One ordinary Terminator per full five may replace Combi-bolter with Incinerator +5, Psilencer +10 or Heavy Psy-lance +20. Justicar may separately take any of those or Psycannon +20. Brotherhood Banner +30, Justicar only: Vanguard (2) while alive; only Combi-bolter or Psycannon allowed with banner.
+- One Apothecary upgrade per squad +40: loses ranged weapon, gains Greatsword or free replacement Warding Staff, grants unit Feel No Pain (6+) while alive. No hammer for Apothecary.
+- Innate Titan's Judgement (WP -2, +1 Wound Tests); up to one additional power: Ætheric Translocation free (WP -2), Adamantine Ward +10 (WP -3, incoming Strength -1), Righteous Ascendance +15 (WP -3, +1 A), Nemesis Ascendance +20 (WP -3, +1 melee Damage, including D3 hammers).
+- New Recruit runtime validation of shared limits and detachment availability remains pending.
