@@ -1,6 +1,6 @@
 # Grey Knights — Liber Titan (homebrew HH3.0)
 
-Version 0.7. Separate faction catalogue: [Grey Knights.json](../Grey%20Knights.json). Strike Squad, Interceptor Squad and Purgation Squad have approved profiles and are implemented. The remaining entries are a design roadmap, not playable entries yet.
+Version 0.8. Separate faction catalogue: [Grey Knights.json](../Grey%20Knights.json). Strike Squad, Interceptor Squad, Purgation Squad and Sanctic Breacher Squad have approved profiles and are implemented. The remaining entries are a design roadmap, not playable entries yet.
 
 | Role | Unit | Status |
 |---|---|---|
@@ -19,6 +19,7 @@ Version 0.7. Separate faction catalogue: [Grey Knights.json](../Grey%20Knights.j
 | Command | Chaplain (Terminator armour) | Planned |
 | Troops | Strike Squad | Implemented v0.5 |
 | Troops | Interceptor Squad | Implemented v0.2 |
+| Troops | Sanctic Breacher Squad | Implemented v0.1 |
 | Elites | Paladin Squad | Planned |
 | Elites | Purifier Squad | Planned |
 | Elites | Veteran Strike Squad | Planned |
@@ -56,3 +57,10 @@ Strike Squad: 180 pts for Justicar + 4 Knights; additional Knights 35 each. Exac
 - Psycannon 36 inches: sustained FP3 RS7 AP4 D1, Breaching (4+), Shred (4+); focused FP1 RS10 AP2 D1, Armourbane, Ordnance (D), Overload (1).
 - Mandatory Aegis of Titan; optional one additional power: Hammerhand +5, Sanctuary +15, Psybolt Ammunition +30, Ethereal Advance +20, Ætheric Translocation +5. See catalogue for full effects.
 - New Recruit runtime validation of shared weapon limit and detachment availability remains pending.
+
+## Sanctic Breacher Squad v0.1 — catalogue revision 8
+- Troops: 235 pts for Justicar and four Breachers; +45 pts per additional Breacher, maximum ten. WS5 BS4 I3 A3 W2 SAV2+ INV6+ throughout. Line (1); Infantry, no Heavy Sub-Type, Run permitted.
+- Bolt pistols only. Sword free, Halberd +5. Ordinary Breachers share two Daemon Hammers or Bulwark Greatswords per full five models (+15 each). Justicar may separately take either weapon +15 or a Warding Staff +10; no other model can take a staff. No Falchions.
+- Bulwark Greatsword: IM I, AM A, SM +2, AP3, D1; Breaching (4+), Shred (4+), Duellist's Edge (1), Sanctic Bane.
+- Mandatory Sanctic Bulwark (WP -2, 5++ until next own Player Turn). Up to one additional power: Aegis of Titan +5, Hammerhand free, Ætheric Translocation +10, Righteous Fury +15 (WP -3, +1 A), Unyielding Aegis +35 (WP -4, Eternal Warrior (1)), Psychic Deflection free (WP -1, enemy ranged RS -1). Full timing in catalogue.
+- New Recruit runtime validation of shared equipment limits and detachment visibility remains pending.
