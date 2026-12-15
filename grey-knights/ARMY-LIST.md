@@ -1,11 +1,11 @@
 # Grey Knights — Liber Titan (homebrew HH3.0)
 
-Version 0.10. Separate faction catalogue: [Grey Knights.json](../Grey%20Knights.json). Strike Squad, Interceptor Squad, Purgation Squad, Sanctic Breacher Squad, Brotherhood Terminator Squad and Paladin Squad have approved profiles and are implemented. The remaining entries are a design roadmap, not playable entries yet.
+Version 0.11. Separate faction catalogue: [Grey Knights.json](../Grey%20Knights.json). Strike Squad, Interceptor Squad, Purgation Squad, Sanctic Breacher Squad, Brotherhood Terminator Squad Paladin Squad and Lord Paragon have approved profiles and are implemented. The remaining entries are a design roadmap, not playable entries yet.
 
 | Role | Unit | Status |
 |---|---|---|
 | High Command | Named Grand Master (name TBD) | Planned |
-| High Command | Paladin Brotherhood Master | Planned |
+| High Command | Lord Paragon (Master of the Paladin Order) | Implemented v0.7 |
 | High Command | Grand Master | Planned |
 | Command | Brother-Captain | Planned |
 | Command | Brotherhood Champion (Purifier) | Planned |
@@ -81,3 +81,13 @@ Strike Squad: 180 pts for Justicar + 4 Knights; additional Knights 35 each. Exac
 - Distortion of Reality innate WP -5, once successfully per battle, INV3+ against ranged attacks until next own Player Turn. Up to one additional power: Unbreakable Will +20 WP -2 FNP5+; Nemesis Supremacy +30 WP -4 +1 S and A; Judgement of the Emperor +40 WP -3 Murderous (6+) and -2 A; Wrath of the Nine Trials +60 WP -5 +1 S, Critical Hit (6+), -2 A. Minimum one attack.
 - Grey Knights Elites cannot receive Prime Status, except one Paladin Squad per entire roster. Paladin Prime Status selection is present; its custom advantage remains pending author specification. No unique benefit assigned yet.
 - New Recruit runtime validation of roster limits, equipment limits, Prime category behavior and detachment availability remains pending.
+
+## Lord Paragon v0.7 — catalogue revision 11
+- High Command, 0–1 per roster, 225 pts. Infantry (Command): M6 WS7 BS5 S4 T5 W4 I5 A5 LD10 CL10 WP10 IN9 SAV2+ INV4+. Deep Strike, no innate Eternal Warrior, no Heavy Sub-Type, Line or Vanguard.
+- Exalted Nine Trials: enemies within 10 inches suffer -1 to Characteristic Checks, non-stacking with Paladin aura. Immunity to hostile psychic powers, not ordinary Psychic weapon attacks. No innate re-rolls.
+- Melee: Greatsword free (S+3 AP2 D2, Shred 4+, Duellist's Edge 2); Halberd +10 (IM+1 S+2 AP2 D1, Shred 4+, Duellist's Edge 1); Falchions +15 (AM+2 S+1 AP3 D1, Breaching 4+, Shred 4+); Daemon Hammer +25 (IM-3 S+5 AP2 D2, Impact (D), Armourbane). All have Sanctic Bane.
+- Ranged: Combi-bolter free, Incinerator +5, Psilencer +10, Heavy Psy-lance +20, Psycannon +20, Exalted Psycannon +30 (standard profiles, sustained FP4). Innate Edict of Annihilation R18 FP4 RS6 AP3 D1, Breaching 4+, Shred 5+, Panic 1, Sanctic Bane, Psychic. Normal shooting without WP check or psychic action.
+- One relic maximum: Aegis of the First Paladin +30 (passive Eternal Warrior 1, WP -6 activation upgrades to 2 until next own Player Turn), or Terminus +50 (replaces melee weapon, IM I AM A SM+3 AP2 D3, Duellist's Edge 2, Murderous 6+, Sanctic Bane; NO Shred).
+- Up to one additional power: Judgement of the Nine +30 WP -3 Murderous 5+ without attack penalty; Martial Ascendancy +15 WP -2 +1 S; Dominion of Silence +20 WP -3 enemy within 8 inches -1 I. Effects last current Assault Phase. Shield activation separate. Bulwark of Conviction removed.
+- Gambit Execution of the Unworthy: once per Challenge, -2 Focus Roll and +1 melee Damage for current Strike Step within Challenge only.
+- In-app validation of loadouts and detachment availability remains pending; some weapon rules are represented as profile text rather than linked definitions.
