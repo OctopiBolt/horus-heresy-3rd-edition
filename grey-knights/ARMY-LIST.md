@@ -1,11 +1,11 @@
 # Grey Knights — Liber Titan (homebrew HH3.0)
 
-Version 0.12. Separate faction catalogue: [Grey Knights.json](../Grey%20Knights.json). Strike Squad, Interceptor Squad, Purgation Squad, Sanctic Breacher Squad, Brotherhood Terminator Squad Paladin Squad and Lord Paragon have approved profiles and are implemented. The remaining entries are a design roadmap, not playable entries yet.
+Version 0.13. Separate faction catalogue: [Grey Knights.json](../Grey%20Knights.json). Strike Squad, Interceptor Squad, Purgation Squad, Sanctic Breacher Squad, Brotherhood Terminator Squad Paladin Squad and Lord Paragon have approved profiles and are implemented. The remaining entries are a design roadmap, not playable entries yet.
 
 | Role | Unit | Status |
 |---|---|---|
 | High Command | Named Grand Master (name TBD) | Planned |
-| High Command | Lord Paragon (Master of the Paladin Order) | Implemented v0.8 |
+| High Command | Lord Paragon (Master of the Paladin Order) | Implemented v0.9 |
 | High Command | Grand Master | Planned |
 | Command | Brother-Captain | Planned |
 | Command | Brotherhood Champion (Purifier) | Planned |
@@ -97,3 +97,9 @@ Strike Squad: 180 pts for Justicar + 4 Knights; additional Knights 35 each. Exac
 - Nemesis Paragon Halberd: IM +1, AM A, SM +2, AP2, D1; Duellist's Edge (1), Sanctic Bane. No Shred. +10 pts.
 - Terminus: IM I, AM A, SM +3, AP2, D2; Shred (4+), Duellist's Edge (2), Murderous (6+), Sanctic Bane. +50 pts. Replaces prior v0.7 profile.
 - All other Lord Paragon options, restrictions, rules and prices unchanged. Runtime New Recruit validation remains pending.
+
+## Lord Paragon v0.9 — catalogue revision 13
+- Base cost increased to 280 pts. All v0.8 weapon profiles and other prices remain unchanged.
+- Exactly one loadout: no relic (normal melee and ranged choices); Aegis of the First Paladin +30 (normal melee choice, no Combi-bolter or special/heavy ranged weapon); Terminus +50 (additional melee weapon, retains normal melee choice and mandatory Combi-bolter, no special/heavy ranged weapon).
+- Edict of Annihilation remains innate in all three loadouts. No simultaneous relics. Normal melee weapon selection rules apply; no custom extra attack for carrying two weapons.
+- These restrictions supersede the earlier relic descriptions. Runtime New Recruit validation remains pending.
