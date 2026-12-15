@@ -6,7 +6,7 @@
     "gameSystemId": "sys-9fe4-1dc3-b7c2-73cf",
     "gameSystemRevision": 57,
     "library": false,
-    "revision": 11,
+    "revision": 12,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "authorName": "OctopiBolt - Grey Knights Homebrew",
@@ -11131,7 +11131,7 @@
               {
                 "name": "IM",
                 "typeId": "6eec-4093-f946-1014",
-                "$text": "I"
+                "$text": "-1"
               },
               {
                 "name": "AM",
@@ -11156,7 +11156,7 @@
               {
                 "name": "Special Rules",
                 "typeId": "ebe0-7b28-b40c-694e",
-                "$text": "Shred (4+), Duellist's Edge (2), Sanctic Bane"
+                "$text": "Duellist's Edge (1), Sanctic Bane"
               },
               {
                 "name": "Traits",
@@ -11216,7 +11216,7 @@
               {
                 "name": "Special Rules",
                 "typeId": "ebe0-7b28-b40c-694e",
-                "$text": "Shred (4+), Duellist's Edge (1), Sanctic Bane"
+                "$text": "Duellist's Edge (1), Sanctic Bane"
               },
               {
                 "name": "Traits",
@@ -11391,12 +11391,12 @@
               {
                 "name": "D",
                 "typeId": "6a9d-4feb-065a-33e7",
-                "$text": "3"
+                "$text": "2"
               },
               {
                 "name": "Special Rules",
                 "typeId": "ebe0-7b28-b40c-694e",
-                "$text": "Duellist's Edge (2), Murderous (6+), Sanctic Bane"
+                "$text": "Shred (4+), Duellist's Edge (2), Murderous (6+), Sanctic Bane"
               },
               {
                 "name": "Traits",
@@ -11413,6 +11413,20 @@
             "targetId": "9c03-6b71-0005-a913",
             "type": "rule",
             "hidden": false
+          },
+          {
+            "name": "Shred (X)",
+            "id": "9c0c-6b71-0001-a913",
+            "targetId": "d01e-f96b-b5c1-8fb1",
+            "type": "rule",
+            "hidden": false,
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Shred (4+)"
+              }
+            ]
           }
         ]
       },
