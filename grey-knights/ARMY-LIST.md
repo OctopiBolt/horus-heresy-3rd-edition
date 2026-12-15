@@ -1,6 +1,6 @@
 # Grey Knights — Liber Titan (homebrew HH3.0)
 
-Version 0.9. Separate faction catalogue: [Grey Knights.json](../Grey%20Knights.json). Strike Squad, Interceptor Squad, Purgation Squad Sanctic Breacher Squad and Brotherhood Terminator Squad have approved profiles and are implemented. The remaining entries are a design roadmap, not playable entries yet.
+Version 0.10. Separate faction catalogue: [Grey Knights.json](../Grey%20Knights.json). Strike Squad, Interceptor Squad, Purgation Squad, Sanctic Breacher Squad, Brotherhood Terminator Squad and Paladin Squad have approved profiles and are implemented. The remaining entries are a design roadmap, not playable entries yet.
 
 | Role | Unit | Status |
 |---|---|---|
@@ -20,7 +20,7 @@ Version 0.9. Separate faction catalogue: [Grey Knights.json](../Grey%20Knights.j
 | Troops | Strike Squad | Implemented v0.5 |
 | Troops | Interceptor Squad | Implemented v0.2 |
 | Troops | Sanctic Breacher Squad | Implemented v0.1 |
-| Elites | Paladin Squad | Planned |
+| Elites | Paladin Squad | Implemented v0.4 |
 | Elites | Purifier Squad | Planned |
 | Elites | Veteran Strike Squad | Planned |
 | Elites | Veteran Interceptor Squad | Planned |
@@ -72,3 +72,12 @@ Strike Squad: 180 pts for Justicar + 4 Knights; additional Knights 35 each. Exac
 - One Apothecary upgrade per squad +40: loses ranged weapon, gains Greatsword or free replacement Warding Staff, grants unit Feel No Pain (6+) while alive. No hammer for Apothecary.
 - Innate Titan's Judgement (WP -2, +1 Wound Tests); up to one additional power: Ætheric Translocation free (WP -2), Adamantine Ward +10 (WP -3, incoming Strength -1), Righteous Ascendance +15 (WP -3, +1 A), Nemesis Ascendance +20 (WP -3, +1 melee Damage, including D3 hammers).
 - New Recruit runtime validation of shared limits and detachment availability remains pending.
+
+## Paladin Squad v0.4 — catalogue revision 10
+- Elites: 300 pts for Paragon and two Paladins; +95 pts per additional model, maximum six; maximum two squads per roster. M6 WS6 BS5 S4 T5 W3 I4 A3 LD9 CL9 WP9 IN9 SAV2+ INV4+; Paragon I5 A4 LD10 CL10 WP10. No Heavy Sub-Type, Eternal Warrior, Line or Vanguard. Deep Strike built in.
+- Nine Trials of Titan: enemy units within 8 inches suffer -1 to Characteristic Checks, non-stacking; immunity to hostile psychic powers, not ordinary Psychic weapon attacks. Allied and own powers allowed.
+- Standard Force Sword and Combi-bolter. Greatsword, Halberd, Falchions +10 each; Paladin Daemon Hammer +25, two per full three models; Blade of the Paragon +15, Paragon only. All non-Apothecary models may replace Combi-bolter with Incinerator +5, Psilencer +10, Heavy Psy-lance +20 or Psycannon +20.
+- Paragon may take Banner of the Nine Trials +40, +1 to Characteristic Checks while alive. One ordinary Paladin may become Apothecary +50, grants unit Feel No Pain (5+) while alive, loses all previous weapons and receives mandatory exclusive Warding Staff with Sanctic Discharge ranged profile. No other model may take staff.
+- Distortion of Reality innate WP -5, once successfully per battle, INV3+ against ranged attacks until next own Player Turn. Up to one additional power: Unbreakable Will +20 WP -2 FNP5+; Nemesis Supremacy +30 WP -4 +1 S and A; Judgement of the Emperor +40 WP -3 Murderous (6+) and -2 A; Wrath of the Nine Trials +60 WP -5 +1 S, Critical Hit (6+), -2 A. Minimum one attack.
+- Grey Knights Elites cannot receive Prime Status, except one Paladin Squad per entire roster. Paladin Prime Status selection is present; its custom advantage remains pending author specification. No unique benefit assigned yet.
+- New Recruit runtime validation of roster limits, equipment limits, Prime category behavior and detachment availability remains pending.
