@@ -6,7 +6,7 @@
     "gameSystemId": "sys-9fe4-1dc3-b7c2-73cf",
     "gameSystemRevision": 57,
     "library": false,
-    "revision": 9,
+    "revision": 10,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "authorName": "OctopiBolt - Grey Knights Homebrew",
@@ -8928,6 +8928,2193 @@
             ]
           }
         ]
+      },
+      {
+        "name": "Nemesis Paladin Greatsword",
+        "id": "9c0a-6b71-0001-a913",
+        "type": "upgrade",
+        "hidden": false,
+        "profiles": [
+          {
+            "name": "Nemesis Paladin Greatsword",
+            "id": "9c0a-6b71-0002-a913",
+            "typeId": "3587-6dcd-005c-c263",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {
+                "name": "IM",
+                "typeId": "6eec-4093-f946-1014",
+                "$text": "I"
+              },
+              {
+                "name": "AM",
+                "typeId": "03d0-6094-84f0-e27e",
+                "$text": "A"
+              },
+              {
+                "name": "SM",
+                "typeId": "4505-de6f-d4ae-6280",
+                "$text": "+2"
+              },
+              {
+                "name": "AP",
+                "typeId": "a014-126b-3b7b-27e8",
+                "$text": "2"
+              },
+              {
+                "name": "D",
+                "typeId": "6a9d-4feb-065a-33e7",
+                "$text": "1"
+              },
+              {
+                "name": "Special Rules",
+                "typeId": "ebe0-7b28-b40c-694e",
+                "$text": "Shred (4+), Sanctic Bane"
+              },
+              {
+                "name": "Traits",
+                "typeId": "76e3-c188-bc65-3467",
+                "$text": "Power, Psychic"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Sanctic Bane",
+            "id": "9c0a-6b71-0003-a913",
+            "targetId": "9c03-6b71-0005-a913",
+            "type": "rule",
+            "hidden": false
+          }
+        ]
+      },
+      {
+        "name": "Nemesis Paladin Halberd",
+        "id": "9c0a-6b71-0004-a913",
+        "type": "upgrade",
+        "hidden": false,
+        "profiles": [
+          {
+            "name": "Nemesis Paladin Halberd",
+            "id": "9c0a-6b71-0005-a913",
+            "typeId": "3587-6dcd-005c-c263",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {
+                "name": "IM",
+                "typeId": "6eec-4093-f946-1014",
+                "$text": "+1"
+              },
+              {
+                "name": "AM",
+                "typeId": "03d0-6094-84f0-e27e",
+                "$text": "A"
+              },
+              {
+                "name": "SM",
+                "typeId": "4505-de6f-d4ae-6280",
+                "$text": "+1"
+              },
+              {
+                "name": "AP",
+                "typeId": "a014-126b-3b7b-27e8",
+                "$text": "2"
+              },
+              {
+                "name": "D",
+                "typeId": "6a9d-4feb-065a-33e7",
+                "$text": "1"
+              },
+              {
+                "name": "Special Rules",
+                "typeId": "ebe0-7b28-b40c-694e",
+                "$text": "Shred (5+), Sanctic Bane"
+              },
+              {
+                "name": "Traits",
+                "typeId": "76e3-c188-bc65-3467",
+                "$text": "Power, Psychic"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Sanctic Bane",
+            "id": "9c0a-6b71-0006-a913",
+            "targetId": "9c03-6b71-0005-a913",
+            "type": "rule",
+            "hidden": false
+          }
+        ]
+      },
+      {
+        "name": "Nemesis Paladin Falchions",
+        "id": "9c0a-6b71-0007-a913",
+        "type": "upgrade",
+        "hidden": false,
+        "profiles": [
+          {
+            "name": "Nemesis Paladin Falchions",
+            "id": "9c0a-6b71-0008-a913",
+            "typeId": "3587-6dcd-005c-c263",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {
+                "name": "IM",
+                "typeId": "6eec-4093-f946-1014",
+                "$text": "I"
+              },
+              {
+                "name": "AM",
+                "typeId": "03d0-6094-84f0-e27e",
+                "$text": "+1"
+              },
+              {
+                "name": "SM",
+                "typeId": "4505-de6f-d4ae-6280",
+                "$text": "+1"
+              },
+              {
+                "name": "AP",
+                "typeId": "a014-126b-3b7b-27e8",
+                "$text": "3"
+              },
+              {
+                "name": "D",
+                "typeId": "6a9d-4feb-065a-33e7",
+                "$text": "1"
+              },
+              {
+                "name": "Special Rules",
+                "typeId": "ebe0-7b28-b40c-694e",
+                "$text": "Breaching (4+), Shred (4+), Sanctic Bane"
+              },
+              {
+                "name": "Traits",
+                "typeId": "76e3-c188-bc65-3467",
+                "$text": "Power, Psychic"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Sanctic Bane",
+            "id": "9c0a-6b71-0009-a913",
+            "targetId": "9c03-6b71-0005-a913",
+            "type": "rule",
+            "hidden": false
+          }
+        ]
+      },
+      {
+        "name": "Nemesis Paladin Daemon Hammer",
+        "id": "9c0a-6b71-000a-a913",
+        "type": "upgrade",
+        "hidden": false,
+        "profiles": [
+          {
+            "name": "Nemesis Paladin Daemon Hammer",
+            "id": "9c0a-6b71-000b-a913",
+            "typeId": "3587-6dcd-005c-c263",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {
+                "name": "IM",
+                "typeId": "6eec-4093-f946-1014",
+                "$text": "-1"
+              },
+              {
+                "name": "AM",
+                "typeId": "03d0-6094-84f0-e27e",
+                "$text": "A"
+              },
+              {
+                "name": "SM",
+                "typeId": "4505-de6f-d4ae-6280",
+                "$text": "+4"
+              },
+              {
+                "name": "AP",
+                "typeId": "a014-126b-3b7b-27e8",
+                "$text": "2"
+              },
+              {
+                "name": "D",
+                "typeId": "6a9d-4feb-065a-33e7",
+                "$text": "2"
+              },
+              {
+                "name": "Special Rules",
+                "typeId": "ebe0-7b28-b40c-694e",
+                "$text": "Impact (D), Armourbane, Sanctic Bane"
+              },
+              {
+                "name": "Traits",
+                "typeId": "76e3-c188-bc65-3467",
+                "$text": "Power, Psychic"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Sanctic Bane",
+            "id": "9c0a-6b71-000c-a913",
+            "targetId": "9c03-6b71-0005-a913",
+            "type": "rule",
+            "hidden": false
+          }
+        ],
+        "constraints": [
+          {
+            "id": "9c0a-6b71-0015-a913",
+            "field": "selections",
+            "scope": "unit",
+            "shared": true,
+            "type": "max",
+            "value": 0,
+            "includeChildSelections": true
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "9c0a-6b71-0015-a913",
+            "type": "increment",
+            "value": 2,
+            "repeats": [
+              {
+                "childId": "model",
+                "field": "selections",
+                "includeChildSelections": true,
+                "repeats": 1,
+                "roundUp": false,
+                "scope": "unit",
+                "shared": true,
+                "value": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Nemesis Paladin Warding Staff",
+        "id": "9c0a-6b71-000d-a913",
+        "type": "upgrade",
+        "hidden": false,
+        "profiles": [
+          {
+            "name": "Nemesis Paladin Warding Staff",
+            "id": "9c0a-6b71-000e-a913",
+            "typeId": "3587-6dcd-005c-c263",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {
+                "name": "IM",
+                "typeId": "6eec-4093-f946-1014",
+                "$text": "I"
+              },
+              {
+                "name": "AM",
+                "typeId": "03d0-6094-84f0-e27e",
+                "$text": "A"
+              },
+              {
+                "name": "SM",
+                "typeId": "4505-de6f-d4ae-6280",
+                "$text": "+1"
+              },
+              {
+                "name": "AP",
+                "typeId": "a014-126b-3b7b-27e8",
+                "$text": "3"
+              },
+              {
+                "name": "D",
+                "typeId": "6a9d-4feb-065a-33e7",
+                "$text": "1"
+              },
+              {
+                "name": "Special Rules",
+                "typeId": "ebe0-7b28-b40c-694e",
+                "$text": "Breaching (5+), Ætheric Conduit, Sanctic Bane"
+              },
+              {
+                "name": "Traits",
+                "typeId": "76e3-c188-bc65-3467",
+                "$text": "Power, Psychic"
+              }
+            ]
+          },
+          {
+            "name": "Sanctic Discharge",
+            "id": "9c0a-6b71-0010-a913",
+            "typeId": "c591-09ed-3e6f-eb2b",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {
+                "name": "R",
+                "typeId": "cdb0-8654-6840-1037",
+                "$text": "18"
+              },
+              {
+                "name": "FP",
+                "typeId": "5037-1f27-1790-e355",
+                "$text": "3"
+              },
+              {
+                "name": "RS",
+                "typeId": "b9da-ee13-79f9-fa63",
+                "$text": "6"
+              },
+              {
+                "name": "AP",
+                "typeId": "7a23-0248-2b94-5951",
+                "$text": "3"
+              },
+              {
+                "name": "D",
+                "typeId": "88c3-1ca5-7dc1-f291",
+                "$text": "1"
+              },
+              {
+                "name": "Special Rules",
+                "typeId": "5aad-137a-8ee2-63fd",
+                "$text": "Breaching (4+), Shred (5+), Sanctic Bane"
+              },
+              {
+                "name": "Traits",
+                "typeId": "1247-79d2-6cc1-8a03",
+                "$text": "Psychic"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Sanctic Bane",
+            "id": "9c0a-6b71-000f-a913",
+            "targetId": "9c03-6b71-0005-a913",
+            "type": "rule",
+            "hidden": false
+          },
+          {
+            "name": "Ætheric Conduit",
+            "id": "9c0a-6b71-0011-a913",
+            "targetId": "9c03-6b71-0006-a913",
+            "type": "rule",
+            "hidden": false
+          }
+        ]
+      },
+      {
+        "name": "Blade of the Paragon",
+        "id": "9c0a-6b71-0012-a913",
+        "type": "upgrade",
+        "hidden": false,
+        "profiles": [
+          {
+            "name": "Blade of the Paragon",
+            "id": "9c0a-6b71-0013-a913",
+            "typeId": "3587-6dcd-005c-c263",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {
+                "name": "IM",
+                "typeId": "6eec-4093-f946-1014",
+                "$text": "I"
+              },
+              {
+                "name": "AM",
+                "typeId": "03d0-6094-84f0-e27e",
+                "$text": "A"
+              },
+              {
+                "name": "SM",
+                "typeId": "4505-de6f-d4ae-6280",
+                "$text": "+3"
+              },
+              {
+                "name": "AP",
+                "typeId": "a014-126b-3b7b-27e8",
+                "$text": "2"
+              },
+              {
+                "name": "D",
+                "typeId": "6a9d-4feb-065a-33e7",
+                "$text": "2"
+              },
+              {
+                "name": "Special Rules",
+                "typeId": "ebe0-7b28-b40c-694e",
+                "$text": "Shred (4+), Duellist's Edge (2), Sanctic Bane"
+              },
+              {
+                "name": "Traits",
+                "typeId": "76e3-c188-bc65-3467",
+                "$text": "Power, Psychic"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Sanctic Bane",
+            "id": "9c0a-6b71-0014-a913",
+            "targetId": "9c03-6b71-0005-a913",
+            "type": "rule",
+            "hidden": false
+          }
+        ]
+      },
+      {
+        "name": "Paladin Squad",
+        "id": "9c0a-6b71-002a-a913",
+        "type": "unit",
+        "costs": [
+          {
+            "name": "Point(s)",
+            "typeId": "9893-c379-920b-8982",
+            "value": 110
+          }
+        ],
+        "constraints": [
+          {
+            "id": "9c0a-6b71-002b-a913",
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 2,
+            "includeChildForces": true,
+            "includeChildSelections": true
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Paragon",
+            "id": "9c0a-6b71-002c-a913",
+            "type": "model",
+            "costs": [
+              {
+                "name": "Point(s)",
+                "typeId": "9893-c379-920b-8982",
+                "value": 0
+              }
+            ],
+            "constraints": [
+              {
+                "id": "9c0a-6b71-0078-a913",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "9c0a-6b71-0079-a913",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "categoryLinks": [
+              {
+                "name": "Infantry Model Type",
+                "id": "9c0a-6b71-002f-a913",
+                "targetId": "594d-fa82-13cb-a345",
+                "primary": false
+              },
+              {
+                "name": "Sergeant Model Sub-Type",
+                "id": "9c0a-6b71-0030-a913",
+                "targetId": "8045-89a4-76d4-fcef",
+                "primary": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Paragon",
+                "id": "9c0a-6b71-0031-a913",
+                "typeId": "a76f-8e23-8c3e-166d",
+                "typeName": "Profile",
+                "characteristics": [
+                  {
+                    "name": "Type",
+                    "typeId": "50fc-9241-d4a2-045b",
+                    "$text": "Infantry (Sergeant)"
+                  },
+                  {
+                    "name": "M",
+                    "typeId": "a106-a779-d272-5e93",
+                    "$text": "6"
+                  },
+                  {
+                    "name": "WS",
+                    "typeId": "253c-d694-4695-c89e",
+                    "$text": "6"
+                  },
+                  {
+                    "name": "BS",
+                    "typeId": "0cd5-b269-e3bc-028b",
+                    "$text": "5"
+                  },
+                  {
+                    "name": "S",
+                    "typeId": "498f-dce1-59fd-d8d7",
+                    "$text": "4"
+                  },
+                  {
+                    "name": "T",
+                    "typeId": "3120-8275-e537-ecd2",
+                    "$text": "5"
+                  },
+                  {
+                    "name": "W",
+                    "typeId": "f5cc-79a3-d302-cc1d",
+                    "$text": "3"
+                  },
+                  {
+                    "name": "I",
+                    "typeId": "af9d-7db8-dc95-71c1",
+                    "$text": "5"
+                  },
+                  {
+                    "name": "A",
+                    "typeId": "024e-bdb1-7982-25a0",
+                    "$text": "4"
+                  },
+                  {
+                    "name": "LD",
+                    "typeId": "02ad-ebe6-86e7-9fd6",
+                    "$text": "10"
+                  },
+                  {
+                    "name": "CL",
+                    "typeId": "9cd1-0e7c-2cd6-5f2f",
+                    "$text": "10"
+                  },
+                  {
+                    "name": "WP",
+                    "typeId": "f714-1726-37d3-44df",
+                    "$text": "10"
+                  },
+                  {
+                    "name": "IN",
+                    "typeId": "29c5-925d-5b1d-1e77",
+                    "$text": "9"
+                  },
+                  {
+                    "name": "SAV",
+                    "typeId": "03bd-4ecb-351d-143b",
+                    "$text": "2+"
+                  },
+                  {
+                    "name": "INV",
+                    "typeId": "a951-a772-7ce0-0b64",
+                    "$text": "4+"
+                  }
+                ],
+                "sortIndex": 1
+              },
+              {
+                "name": "Grey Knights",
+                "id": "9c0a-6b71-0032-a913",
+                "typeId": "d5a9-9164-1e30-7a35",
+                "typeName": "Traits",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "typeId": "d5eb-0b8b-0f26-6233",
+                    "$text": "Loyalist, Grey Knights, Psyker, Sanctic"
+                  }
+                ]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Melee weapon",
+                "id": "9c0a-6b71-0095-a913",
+                "constraints": [
+                  {
+                    "id": "9c0a-6b71-0096-a913",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "9c0a-6b71-0097-a913",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "selectionEntries": [
+                  {
+                    "name": "Nemesis Force Sword",
+                    "id": "9c0a-6b71-007d-a913",
+                    "type": "upgrade",
+                    "costs": [
+                      {
+                        "name": "Point(s)",
+                        "typeId": "9893-c379-920b-8982",
+                        "value": 0
+                      }
+                    ],
+                    "entryLinks": [
+                      {
+                        "name": "Nemesis Force Sword",
+                        "id": "9c0a-6b71-007e-a913",
+                        "targetId": "9c03-6b71-000a-a913",
+                        "type": "selectionEntry",
+                        "hidden": false,
+                        "import": true,
+                        "constraints": [
+                          {
+                            "id": "9c0a-6b71-007f-a913",
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "min",
+                            "value": 1
+                          },
+                          {
+                            "id": "9c0a-6b71-0080-a913",
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "max",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Nemesis Paladin Greatsword",
+                    "id": "9c0a-6b71-0081-a913",
+                    "type": "upgrade",
+                    "costs": [
+                      {
+                        "name": "Point(s)",
+                        "typeId": "9893-c379-920b-8982",
+                        "value": 10
+                      }
+                    ],
+                    "entryLinks": [
+                      {
+                        "name": "Nemesis Paladin Greatsword",
+                        "id": "9c0a-6b71-0082-a913",
+                        "targetId": "9c0a-6b71-0001-a913",
+                        "type": "selectionEntry",
+                        "hidden": false,
+                        "import": true,
+                        "constraints": [
+                          {
+                            "id": "9c0a-6b71-0083-a913",
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "min",
+                            "value": 1
+                          },
+                          {
+                            "id": "9c0a-6b71-0084-a913",
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "max",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Nemesis Paladin Halberd",
+                    "id": "9c0a-6b71-0085-a913",
+                    "type": "upgrade",
+                    "costs": [
+                      {
+                        "name": "Point(s)",
+                        "typeId": "9893-c379-920b-8982",
+                        "value": 10
+                      }
+                    ],
+                    "entryLinks": [
+                      {
+                        "name": "Nemesis Paladin Halberd",
+                        "id": "9c0a-6b71-0086-a913",
+                        "targetId": "9c0a-6b71-0004-a913",
+                        "type": "selectionEntry",
+                        "hidden": false,
+                        "import": true,
+                        "constraints": [
+                          {
+                            "id": "9c0a-6b71-0087-a913",
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "min",
+                            "value": 1
+                          },
+                          {
+                            "id": "9c0a-6b71-0088-a913",
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "max",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Nemesis Paladin Falchions",
+                    "id": "9c0a-6b71-0089-a913",
+                    "type": "upgrade",
+                    "costs": [
+                      {
+                        "name": "Point(s)",
+                        "typeId": "9893-c379-920b-8982",
+                        "value": 10
+                      }
+                    ],
+                    "entryLinks": [
+                      {
+                        "name": "Nemesis Paladin Falchions",
+                        "id": "9c0a-6b71-008a-a913",
+                        "targetId": "9c0a-6b71-0007-a913",
+                        "type": "selectionEntry",
+                        "hidden": false,
+                        "import": true,
+                        "constraints": [
+                          {
+                            "id": "9c0a-6b71-008b-a913",
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "min",
+                            "value": 1
+                          },
+                          {
+                            "id": "9c0a-6b71-008c-a913",
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "max",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Nemesis Paladin Daemon Hammer",
+                    "id": "9c0a-6b71-008d-a913",
+                    "type": "upgrade",
+                    "costs": [
+                      {
+                        "name": "Point(s)",
+                        "typeId": "9893-c379-920b-8982",
+                        "value": 25
+                      }
+                    ],
+                    "entryLinks": [
+                      {
+                        "name": "Nemesis Paladin Daemon Hammer",
+                        "id": "9c0a-6b71-008e-a913",
+                        "targetId": "9c0a-6b71-000a-a913",
+                        "type": "selectionEntry",
+                        "hidden": false,
+                        "import": true,
+                        "constraints": [
+                          {
+                            "id": "9c0a-6b71-008f-a913",
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "min",
+                            "value": 1
+                          },
+                          {
+                            "id": "9c0a-6b71-0090-a913",
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "max",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Blade of the Paragon",
+                    "id": "9c0a-6b71-0091-a913",
+                    "type": "upgrade",
+                    "costs": [
+                      {
+                        "name": "Point(s)",
+                        "typeId": "9893-c379-920b-8982",
+                        "value": 15
+                      }
+                    ],
+                    "entryLinks": [
+                      {
+                        "name": "Blade of the Paragon",
+                        "id": "9c0a-6b71-0092-a913",
+                        "targetId": "9c0a-6b71-0012-a913",
+                        "type": "selectionEntry",
+                        "hidden": false,
+                        "import": true,
+                        "constraints": [
+                          {
+                            "id": "9c0a-6b71-0093-a913",
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "min",
+                            "value": 1
+                          },
+                          {
+                            "id": "9c0a-6b71-0094-a913",
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "max",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "defaultSelectionEntryId": "9c0a-6b71-007d-a913"
+              },
+              {
+                "name": "Ranged weapon",
+                "id": "9c0a-6b71-00ac-a913",
+                "constraints": [
+                  {
+                    "id": "9c0a-6b71-00ad-a913",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "9c0a-6b71-00ae-a913",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "selectionEntries": [
+                  {
+                    "name": "Combi-bolter",
+                    "id": "9c0a-6b71-0098-a913",
+                    "type": "upgrade",
+                    "costs": [
+                      {
+                        "name": "Point(s)",
+                        "typeId": "9893-c379-920b-8982",
+                        "value": 0
+                      }
+                    ],
+                    "entryLinks": [
+                      {
+                        "name": "Combi-bolter",
+                        "id": "9c0a-6b71-0099-a913",
+                        "targetId": "042d-9e60-db9e-c147",
+                        "type": "selectionEntry",
+                        "hidden": false,
+                        "import": true,
+                        "constraints": [
+                          {
+                            "id": "9c0a-6b71-009a-a913",
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "min",
+                            "value": 1
+                          },
+                          {
+                            "id": "9c0a-6b71-009b-a913",
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "max",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Incinerator",
+                    "id": "9c0a-6b71-009c-a913",
+                    "type": "upgrade",
+                    "costs": [
+                      {
+                        "name": "Point(s)",
+                        "typeId": "9893-c379-920b-8982",
+                        "value": 5
+                      }
+                    ],
+                    "entryLinks": [
+                      {
+                        "name": "Incinerator",
+                        "id": "9c0a-6b71-009d-a913",
+                        "targetId": "9c06-6b71-0002-a913",
+                        "type": "selectionEntry",
+                        "hidden": false,
+                        "import": true,
+                        "constraints": [
+                          {
+                            "id": "9c0a-6b71-009e-a913",
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "min",
+                            "value": 1
+                          },
+                          {
+                            "id": "9c0a-6b71-009f-a913",
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "max",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Psilencer",
+                    "id": "9c0a-6b71-00a0-a913",
+                    "type": "upgrade",
+                    "costs": [
+                      {
+                        "name": "Point(s)",
+                        "typeId": "9893-c379-920b-8982",
+                        "value": 10
+                      }
+                    ],
+                    "entryLinks": [
+                      {
+                        "name": "Psilencer",
+                        "id": "9c0a-6b71-00a1-a913",
+                        "targetId": "9c07-6b71-0004-a913",
+                        "type": "selectionEntry",
+                        "hidden": false,
+                        "import": true,
+                        "constraints": [
+                          {
+                            "id": "9c0a-6b71-00a2-a913",
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "min",
+                            "value": 1
+                          },
+                          {
+                            "id": "9c0a-6b71-00a3-a913",
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "max",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Heavy Psy-lance",
+                    "id": "9c0a-6b71-00a4-a913",
+                    "type": "upgrade",
+                    "costs": [
+                      {
+                        "name": "Point(s)",
+                        "typeId": "9893-c379-920b-8982",
+                        "value": 20
+                      }
+                    ],
+                    "entryLinks": [
+                      {
+                        "name": "Heavy Psy-lance",
+                        "id": "9c0a-6b71-00a5-a913",
+                        "targetId": "9c03-6b71-002a-a913",
+                        "type": "selectionEntry",
+                        "hidden": false,
+                        "import": true,
+                        "constraints": [
+                          {
+                            "id": "9c0a-6b71-00a6-a913",
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "min",
+                            "value": 1
+                          },
+                          {
+                            "id": "9c0a-6b71-00a7-a913",
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "max",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Psycannon",
+                    "id": "9c0a-6b71-00a8-a913",
+                    "type": "upgrade",
+                    "costs": [
+                      {
+                        "name": "Point(s)",
+                        "typeId": "9893-c379-920b-8982",
+                        "value": 20
+                      }
+                    ],
+                    "entryLinks": [
+                      {
+                        "name": "Psycannon",
+                        "id": "9c0a-6b71-00a9-a913",
+                        "targetId": "9c07-6b71-0008-a913",
+                        "type": "selectionEntry",
+                        "hidden": false,
+                        "import": true,
+                        "constraints": [
+                          {
+                            "id": "9c0a-6b71-00aa-a913",
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "min",
+                            "value": 1
+                          },
+                          {
+                            "id": "9c0a-6b71-00ab-a913",
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "max",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "defaultSelectionEntryId": "9c0a-6b71-0098-a913"
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Paladin Aegis Terminator Armour",
+                "id": "9c0a-6b71-0072-a913",
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "9c0a-6b71-0073-a913",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "9c0a-6b71-0074-a913",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "name": "Personal Teleportation Array",
+                "id": "9c0a-6b71-0075-a913",
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "9c0a-6b71-0076-a913",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "9c0a-6b71-0077-a913",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "name": "Banner of the Nine Trials",
+                "id": "9c0a-6b71-007a-a913",
+                "type": "upgrade",
+                "costs": [
+                  {
+                    "name": "Point(s)",
+                    "typeId": "9893-c379-920b-8982",
+                    "value": 40
+                  }
+                ],
+                "rules": [
+                  {
+                    "name": "Banner of the Nine Trials",
+                    "id": "9c0a-6b71-007b-a913",
+                    "description": "While the Paragon survives, all models in this unit gain +1 to the characteristic used for Characteristic Checks. Stacks with Psychic Brotherhood and Ætheric Conduit. Does not grant Line or Vanguard.",
+                    "hidden": false
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "9c0a-6b71-007c-a913",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ]
+              }
+            ],
+            "entryLinks": [],
+            "sortIndex": 1
+          },
+          {
+            "name": "Paladin",
+            "id": "9c0a-6b71-00af-a913",
+            "type": "model",
+            "costs": [
+              {
+                "name": "Point(s)",
+                "typeId": "9893-c379-920b-8982",
+                "value": 95
+              }
+            ],
+            "constraints": [
+              {
+                "id": "9c0a-6b71-00f5-a913",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 2
+              },
+              {
+                "id": "9c0a-6b71-00f6-a913",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 5
+              }
+            ],
+            "categoryLinks": [
+              {
+                "name": "Infantry Model Type",
+                "id": "9c0a-6b71-00b2-a913",
+                "targetId": "594d-fa82-13cb-a345",
+                "primary": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Paladin",
+                "id": "9c0a-6b71-00b3-a913",
+                "typeId": "a76f-8e23-8c3e-166d",
+                "typeName": "Profile",
+                "characteristics": [
+                  {
+                    "name": "Type",
+                    "typeId": "50fc-9241-d4a2-045b",
+                    "$text": "Infantry"
+                  },
+                  {
+                    "name": "M",
+                    "typeId": "a106-a779-d272-5e93",
+                    "$text": "6"
+                  },
+                  {
+                    "name": "WS",
+                    "typeId": "253c-d694-4695-c89e",
+                    "$text": "6"
+                  },
+                  {
+                    "name": "BS",
+                    "typeId": "0cd5-b269-e3bc-028b",
+                    "$text": "5"
+                  },
+                  {
+                    "name": "S",
+                    "typeId": "498f-dce1-59fd-d8d7",
+                    "$text": "4"
+                  },
+                  {
+                    "name": "T",
+                    "typeId": "3120-8275-e537-ecd2",
+                    "$text": "5"
+                  },
+                  {
+                    "name": "W",
+                    "typeId": "f5cc-79a3-d302-cc1d",
+                    "$text": "3"
+                  },
+                  {
+                    "name": "I",
+                    "typeId": "af9d-7db8-dc95-71c1",
+                    "$text": "4"
+                  },
+                  {
+                    "name": "A",
+                    "typeId": "024e-bdb1-7982-25a0",
+                    "$text": "3"
+                  },
+                  {
+                    "name": "LD",
+                    "typeId": "02ad-ebe6-86e7-9fd6",
+                    "$text": "9"
+                  },
+                  {
+                    "name": "CL",
+                    "typeId": "9cd1-0e7c-2cd6-5f2f",
+                    "$text": "9"
+                  },
+                  {
+                    "name": "WP",
+                    "typeId": "f714-1726-37d3-44df",
+                    "$text": "9"
+                  },
+                  {
+                    "name": "IN",
+                    "typeId": "29c5-925d-5b1d-1e77",
+                    "$text": "9"
+                  },
+                  {
+                    "name": "SAV",
+                    "typeId": "03bd-4ecb-351d-143b",
+                    "$text": "2+"
+                  },
+                  {
+                    "name": "INV",
+                    "typeId": "a951-a772-7ce0-0b64",
+                    "$text": "4+"
+                  }
+                ],
+                "sortIndex": 2
+              },
+              {
+                "name": "Grey Knights",
+                "id": "9c0a-6b71-00b4-a913",
+                "typeId": "d5a9-9164-1e30-7a35",
+                "typeName": "Traits",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "typeId": "d5eb-0b8b-0f26-6233",
+                    "$text": "Loyalist, Grey Knights, Psyker, Sanctic"
+                  }
+                ]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Paladin role",
+                "id": "9c0a-6b71-012c-a913",
+                "constraints": [
+                  {
+                    "id": "9c0a-6b71-012d-a913",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "9c0a-6b71-012e-a913",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "selectionEntries": [
+                  {
+                    "name": "Paladin equipment",
+                    "id": "9c0a-6b71-00f7-a913",
+                    "type": "upgrade",
+                    "costs": [
+                      {
+                        "name": "Point(s)",
+                        "typeId": "9893-c379-920b-8982",
+                        "value": 0
+                      }
+                    ],
+                    "selectionEntryGroups": [
+                      {
+                        "name": "Melee weapon",
+                        "id": "9c0a-6b71-010c-a913",
+                        "constraints": [
+                          {
+                            "id": "9c0a-6b71-010d-a913",
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "min",
+                            "value": 1
+                          },
+                          {
+                            "id": "9c0a-6b71-010e-a913",
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "max",
+                            "value": 1
+                          }
+                        ],
+                        "selectionEntries": [
+                          {
+                            "name": "Nemesis Force Sword",
+                            "id": "9c0a-6b71-00f8-a913",
+                            "type": "upgrade",
+                            "costs": [
+                              {
+                                "name": "Point(s)",
+                                "typeId": "9893-c379-920b-8982",
+                                "value": 0
+                              }
+                            ],
+                            "entryLinks": [
+                              {
+                                "name": "Nemesis Force Sword",
+                                "id": "9c0a-6b71-00f9-a913",
+                                "targetId": "9c03-6b71-000a-a913",
+                                "type": "selectionEntry",
+                                "hidden": false,
+                                "import": true,
+                                "constraints": [
+                                  {
+                                    "id": "9c0a-6b71-00fa-a913",
+                                    "field": "selections",
+                                    "scope": "parent",
+                                    "shared": true,
+                                    "type": "min",
+                                    "value": 1
+                                  },
+                                  {
+                                    "id": "9c0a-6b71-00fb-a913",
+                                    "field": "selections",
+                                    "scope": "parent",
+                                    "shared": true,
+                                    "type": "max",
+                                    "value": 1
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "name": "Nemesis Paladin Greatsword",
+                            "id": "9c0a-6b71-00fc-a913",
+                            "type": "upgrade",
+                            "costs": [
+                              {
+                                "name": "Point(s)",
+                                "typeId": "9893-c379-920b-8982",
+                                "value": 10
+                              }
+                            ],
+                            "entryLinks": [
+                              {
+                                "name": "Nemesis Paladin Greatsword",
+                                "id": "9c0a-6b71-00fd-a913",
+                                "targetId": "9c0a-6b71-0001-a913",
+                                "type": "selectionEntry",
+                                "hidden": false,
+                                "import": true,
+                                "constraints": [
+                                  {
+                                    "id": "9c0a-6b71-00fe-a913",
+                                    "field": "selections",
+                                    "scope": "parent",
+                                    "shared": true,
+                                    "type": "min",
+                                    "value": 1
+                                  },
+                                  {
+                                    "id": "9c0a-6b71-00ff-a913",
+                                    "field": "selections",
+                                    "scope": "parent",
+                                    "shared": true,
+                                    "type": "max",
+                                    "value": 1
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "name": "Nemesis Paladin Halberd",
+                            "id": "9c0a-6b71-0100-a913",
+                            "type": "upgrade",
+                            "costs": [
+                              {
+                                "name": "Point(s)",
+                                "typeId": "9893-c379-920b-8982",
+                                "value": 10
+                              }
+                            ],
+                            "entryLinks": [
+                              {
+                                "name": "Nemesis Paladin Halberd",
+                                "id": "9c0a-6b71-0101-a913",
+                                "targetId": "9c0a-6b71-0004-a913",
+                                "type": "selectionEntry",
+                                "hidden": false,
+                                "import": true,
+                                "constraints": [
+                                  {
+                                    "id": "9c0a-6b71-0102-a913",
+                                    "field": "selections",
+                                    "scope": "parent",
+                                    "shared": true,
+                                    "type": "min",
+                                    "value": 1
+                                  },
+                                  {
+                                    "id": "9c0a-6b71-0103-a913",
+                                    "field": "selections",
+                                    "scope": "parent",
+                                    "shared": true,
+                                    "type": "max",
+                                    "value": 1
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "name": "Nemesis Paladin Falchions",
+                            "id": "9c0a-6b71-0104-a913",
+                            "type": "upgrade",
+                            "costs": [
+                              {
+                                "name": "Point(s)",
+                                "typeId": "9893-c379-920b-8982",
+                                "value": 10
+                              }
+                            ],
+                            "entryLinks": [
+                              {
+                                "name": "Nemesis Paladin Falchions",
+                                "id": "9c0a-6b71-0105-a913",
+                                "targetId": "9c0a-6b71-0007-a913",
+                                "type": "selectionEntry",
+                                "hidden": false,
+                                "import": true,
+                                "constraints": [
+                                  {
+                                    "id": "9c0a-6b71-0106-a913",
+                                    "field": "selections",
+                                    "scope": "parent",
+                                    "shared": true,
+                                    "type": "min",
+                                    "value": 1
+                                  },
+                                  {
+                                    "id": "9c0a-6b71-0107-a913",
+                                    "field": "selections",
+                                    "scope": "parent",
+                                    "shared": true,
+                                    "type": "max",
+                                    "value": 1
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "name": "Nemesis Paladin Daemon Hammer",
+                            "id": "9c0a-6b71-0108-a913",
+                            "type": "upgrade",
+                            "costs": [
+                              {
+                                "name": "Point(s)",
+                                "typeId": "9893-c379-920b-8982",
+                                "value": 25
+                              }
+                            ],
+                            "entryLinks": [
+                              {
+                                "name": "Nemesis Paladin Daemon Hammer",
+                                "id": "9c0a-6b71-0109-a913",
+                                "targetId": "9c0a-6b71-000a-a913",
+                                "type": "selectionEntry",
+                                "hidden": false,
+                                "import": true,
+                                "constraints": [
+                                  {
+                                    "id": "9c0a-6b71-010a-a913",
+                                    "field": "selections",
+                                    "scope": "parent",
+                                    "shared": true,
+                                    "type": "min",
+                                    "value": 1
+                                  },
+                                  {
+                                    "id": "9c0a-6b71-010b-a913",
+                                    "field": "selections",
+                                    "scope": "parent",
+                                    "shared": true,
+                                    "type": "max",
+                                    "value": 1
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ],
+                        "defaultSelectionEntryId": "9c0a-6b71-00f8-a913"
+                      },
+                      {
+                        "name": "Ranged weapon",
+                        "id": "9c0a-6b71-0123-a913",
+                        "constraints": [
+                          {
+                            "id": "9c0a-6b71-0124-a913",
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "min",
+                            "value": 1
+                          },
+                          {
+                            "id": "9c0a-6b71-0125-a913",
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "max",
+                            "value": 1
+                          }
+                        ],
+                        "selectionEntries": [
+                          {
+                            "name": "Combi-bolter",
+                            "id": "9c0a-6b71-010f-a913",
+                            "type": "upgrade",
+                            "costs": [
+                              {
+                                "name": "Point(s)",
+                                "typeId": "9893-c379-920b-8982",
+                                "value": 0
+                              }
+                            ],
+                            "entryLinks": [
+                              {
+                                "name": "Combi-bolter",
+                                "id": "9c0a-6b71-0110-a913",
+                                "targetId": "042d-9e60-db9e-c147",
+                                "type": "selectionEntry",
+                                "hidden": false,
+                                "import": true,
+                                "constraints": [
+                                  {
+                                    "id": "9c0a-6b71-0111-a913",
+                                    "field": "selections",
+                                    "scope": "parent",
+                                    "shared": true,
+                                    "type": "min",
+                                    "value": 1
+                                  },
+                                  {
+                                    "id": "9c0a-6b71-0112-a913",
+                                    "field": "selections",
+                                    "scope": "parent",
+                                    "shared": true,
+                                    "type": "max",
+                                    "value": 1
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "name": "Incinerator",
+                            "id": "9c0a-6b71-0113-a913",
+                            "type": "upgrade",
+                            "costs": [
+                              {
+                                "name": "Point(s)",
+                                "typeId": "9893-c379-920b-8982",
+                                "value": 5
+                              }
+                            ],
+                            "entryLinks": [
+                              {
+                                "name": "Incinerator",
+                                "id": "9c0a-6b71-0114-a913",
+                                "targetId": "9c06-6b71-0002-a913",
+                                "type": "selectionEntry",
+                                "hidden": false,
+                                "import": true,
+                                "constraints": [
+                                  {
+                                    "id": "9c0a-6b71-0115-a913",
+                                    "field": "selections",
+                                    "scope": "parent",
+                                    "shared": true,
+                                    "type": "min",
+                                    "value": 1
+                                  },
+                                  {
+                                    "id": "9c0a-6b71-0116-a913",
+                                    "field": "selections",
+                                    "scope": "parent",
+                                    "shared": true,
+                                    "type": "max",
+                                    "value": 1
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "name": "Psilencer",
+                            "id": "9c0a-6b71-0117-a913",
+                            "type": "upgrade",
+                            "costs": [
+                              {
+                                "name": "Point(s)",
+                                "typeId": "9893-c379-920b-8982",
+                                "value": 10
+                              }
+                            ],
+                            "entryLinks": [
+                              {
+                                "name": "Psilencer",
+                                "id": "9c0a-6b71-0118-a913",
+                                "targetId": "9c07-6b71-0004-a913",
+                                "type": "selectionEntry",
+                                "hidden": false,
+                                "import": true,
+                                "constraints": [
+                                  {
+                                    "id": "9c0a-6b71-0119-a913",
+                                    "field": "selections",
+                                    "scope": "parent",
+                                    "shared": true,
+                                    "type": "min",
+                                    "value": 1
+                                  },
+                                  {
+                                    "id": "9c0a-6b71-011a-a913",
+                                    "field": "selections",
+                                    "scope": "parent",
+                                    "shared": true,
+                                    "type": "max",
+                                    "value": 1
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "name": "Heavy Psy-lance",
+                            "id": "9c0a-6b71-011b-a913",
+                            "type": "upgrade",
+                            "costs": [
+                              {
+                                "name": "Point(s)",
+                                "typeId": "9893-c379-920b-8982",
+                                "value": 20
+                              }
+                            ],
+                            "entryLinks": [
+                              {
+                                "name": "Heavy Psy-lance",
+                                "id": "9c0a-6b71-011c-a913",
+                                "targetId": "9c03-6b71-002a-a913",
+                                "type": "selectionEntry",
+                                "hidden": false,
+                                "import": true,
+                                "constraints": [
+                                  {
+                                    "id": "9c0a-6b71-011d-a913",
+                                    "field": "selections",
+                                    "scope": "parent",
+                                    "shared": true,
+                                    "type": "min",
+                                    "value": 1
+                                  },
+                                  {
+                                    "id": "9c0a-6b71-011e-a913",
+                                    "field": "selections",
+                                    "scope": "parent",
+                                    "shared": true,
+                                    "type": "max",
+                                    "value": 1
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "name": "Psycannon",
+                            "id": "9c0a-6b71-011f-a913",
+                            "type": "upgrade",
+                            "costs": [
+                              {
+                                "name": "Point(s)",
+                                "typeId": "9893-c379-920b-8982",
+                                "value": 20
+                              }
+                            ],
+                            "entryLinks": [
+                              {
+                                "name": "Psycannon",
+                                "id": "9c0a-6b71-0120-a913",
+                                "targetId": "9c07-6b71-0008-a913",
+                                "type": "selectionEntry",
+                                "hidden": false,
+                                "import": true,
+                                "constraints": [
+                                  {
+                                    "id": "9c0a-6b71-0121-a913",
+                                    "field": "selections",
+                                    "scope": "parent",
+                                    "shared": true,
+                                    "type": "min",
+                                    "value": 1
+                                  },
+                                  {
+                                    "id": "9c0a-6b71-0122-a913",
+                                    "field": "selections",
+                                    "scope": "parent",
+                                    "shared": true,
+                                    "type": "max",
+                                    "value": 1
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ],
+                        "defaultSelectionEntryId": "9c0a-6b71-010f-a913"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Paladin Apothecary",
+                    "id": "9c0a-6b71-0126-a913",
+                    "type": "upgrade",
+                    "costs": [
+                      {
+                        "name": "Point(s)",
+                        "typeId": "9893-c379-920b-8982",
+                        "value": 50
+                      }
+                    ],
+                    "rules": [
+                      {
+                        "name": "Paladin Apothecary",
+                        "id": "9c0a-6b71-0127-a913",
+                        "description": "Paladin Narthecium: while the Apothecary survives, all models in this unit gain Feel No Pain (5+). The Apothecary replaces all weapons with a mandatory Paladin Warding Staff including Sanctic Discharge. No other model may take this staff.",
+                        "hidden": false
+                      }
+                    ],
+                    "constraints": [
+                      {
+                        "id": "9c0a-6b71-0128-a913",
+                        "field": "selections",
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1,
+                        "includeChildSelections": true
+                      }
+                    ],
+                    "entryLinks": [
+                      {
+                        "name": "Nemesis Paladin Warding Staff",
+                        "id": "9c0a-6b71-0129-a913",
+                        "targetId": "9c0a-6b71-000d-a913",
+                        "type": "selectionEntry",
+                        "hidden": false,
+                        "import": true,
+                        "constraints": [
+                          {
+                            "id": "9c0a-6b71-012a-a913",
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "min",
+                            "value": 1
+                          },
+                          {
+                            "id": "9c0a-6b71-012b-a913",
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "max",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "defaultSelectionEntryId": "9c0a-6b71-00f7-a913"
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Paladin Aegis Terminator Armour",
+                "id": "9c0a-6b71-00ef-a913",
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "9c0a-6b71-00f0-a913",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "9c0a-6b71-00f1-a913",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "name": "Personal Teleportation Array",
+                "id": "9c0a-6b71-00f2-a913",
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "9c0a-6b71-00f3-a913",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "9c0a-6b71-00f4-a913",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ]
+              }
+            ],
+            "entryLinks": [],
+            "sortIndex": 2
+          },
+          {
+            "name": "Prime Status — Paladins (rule pending)",
+            "id": "9c0a-6b71-0026-a913",
+            "type": "upgrade",
+            "costs": [
+              {
+                "name": "Point(s)",
+                "typeId": "9893-c379-920b-8982",
+                "value": 0
+              }
+            ],
+            "rules": [
+              {
+                "name": "Prime Status — Paladins (rule pending)",
+                "id": "9c0a-6b71-0027-a913",
+                "description": "Only one Paladin Squad in the entire army may have Prime Status. This is the sole exception to the Grey Knights Elites restriction. Unique Prime Advantage pending author approval; no bonus currently granted.",
+                "hidden": false
+              }
+            ],
+            "constraints": [
+              {
+                "id": "9c0a-6b71-0028-a913",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              },
+              {
+                "id": "9c0a-6b71-0029-a913",
+                "field": "selections",
+                "scope": "roster",
+                "shared": true,
+                "type": "max",
+                "value": 1,
+                "includeChildForces": true,
+                "includeChildSelections": true
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "category",
+                "type": "add",
+                "value": "276f-7a07-a56c-affd"
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Psychic powers",
+            "id": "9c0a-6b71-012f-a913",
+            "selectionEntries": [
+              {
+                "name": "Distortion of Reality",
+                "id": "9c0a-6b71-0016-a913",
+                "type": "upgrade",
+                "costs": [
+                  {
+                    "name": "Point(s)",
+                    "typeId": "9893-c379-920b-8982",
+                    "value": 0
+                  }
+                ],
+                "rules": [
+                  {
+                    "name": "Distortion of Reality",
+                    "id": "9c0a-6b71-0017-a913",
+                    "description": "WP -5. At the start of your Movement Phase, on success this unit gains INV 3+ against ranged attacks only until the start of your next Player Turn. Melee INV remains 4+. Once successfully manifested per battle.",
+                    "hidden": false
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "9c0a-6b71-0018-a913",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "9c0a-6b71-0019-a913",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Choose up to one additional power",
+                "id": "9c0a-6b71-0130-a913",
+                "constraints": [
+                  {
+                    "id": "9c0a-6b71-0131-a913",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 0
+                  },
+                  {
+                    "id": "9c0a-6b71-0132-a913",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "selectionEntries": [
+                  {
+                    "name": "Unbreakable Will",
+                    "id": "9c0a-6b71-001a-a913",
+                    "type": "upgrade",
+                    "costs": [
+                      {
+                        "name": "Point(s)",
+                        "typeId": "9893-c379-920b-8982",
+                        "value": 20
+                      }
+                    ],
+                    "rules": [
+                      {
+                        "name": "Unbreakable Will",
+                        "id": "9c0a-6b71-001b-a913",
+                        "description": "WP -2. At the start of your Movement Phase, on success this unit gains Feel No Pain (5+) until the start of your next Player Turn. Does not stack with Paladin Narthecium.",
+                        "hidden": false
+                      }
+                    ],
+                    "constraints": [
+                      {
+                        "id": "9c0a-6b71-0022-a913",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Nemesis Supremacy",
+                    "id": "9c0a-6b71-001c-a913",
+                    "type": "upgrade",
+                    "costs": [
+                      {
+                        "name": "Point(s)",
+                        "typeId": "9893-c379-920b-8982",
+                        "value": 30
+                      }
+                    ],
+                    "rules": [
+                      {
+                        "name": "Nemesis Supremacy",
+                        "id": "9c0a-6b71-001d-a913",
+                        "description": "WP -4. At the start of your Assault Phase, on success all models gain +1 S and +1 A until the end of the phase.",
+                        "hidden": false
+                      }
+                    ],
+                    "constraints": [
+                      {
+                        "id": "9c0a-6b71-0023-a913",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Judgement of the Emperor",
+                    "id": "9c0a-6b71-001e-a913",
+                    "type": "upgrade",
+                    "costs": [
+                      {
+                        "name": "Point(s)",
+                        "typeId": "9893-c379-920b-8982",
+                        "value": 40
+                      }
+                    ],
+                    "rules": [
+                      {
+                        "name": "Judgement of the Emperor",
+                        "id": "9c0a-6b71-001f-a913",
+                        "description": "WP -3. At the start of your Assault Phase, on success melee weapons gain Murderous (6+) and all models suffer -2 A (minimum 1) until end of phase.",
+                        "hidden": false
+                      }
+                    ],
+                    "constraints": [
+                      {
+                        "id": "9c0a-6b71-0024-a913",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Wrath of the Nine Trials",
+                    "id": "9c0a-6b71-0020-a913",
+                    "type": "upgrade",
+                    "costs": [
+                      {
+                        "name": "Point(s)",
+                        "typeId": "9893-c379-920b-8982",
+                        "value": 60
+                      }
+                    ],
+                    "rules": [
+                      {
+                        "name": "Wrath of the Nine Trials",
+                        "id": "9c0a-6b71-0021-a913",
+                        "description": "WP -5. At the start of your Assault Phase, on success models gain +1 S, melee weapons gain Critical Hit (6+), and models suffer -2 A (minimum 1) until end of phase.",
+                        "hidden": false
+                      }
+                    ],
+                    "constraints": [
+                      {
+                        "id": "9c0a-6b71-0025-a913",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "sortIndex": 3
+          }
+        ],
+        "rules": [
+          {
+            "name": "Nine Trials of Titan",
+            "id": "9c0a-6b71-0133-a913",
+            "description": "Enemy units within 8 inches of any model in this unit suffer -1 to characteristics used for Characteristic Checks; does not stack with other Paladin squads. Does not affect ordinary Hit, Wound or Save rolls. This unit is immune to hostile psychic powers, including psychic attacks and debuffs; allied and own powers still apply. Ordinary weapon attacks with Psychic trait are not automatically negated.",
+            "hidden": false
+          },
+          {
+            "name": "Paladin Sanctic Discipline",
+            "id": "9c0a-6b71-0134-a913",
+            "description": "Distortion of Reality is innate; choose up to one additional power. Apply normal psychic action limits and Perils of the Warp.",
+            "hidden": false
+          },
+          {
+            "name": "Paladin Equipment and Army Limits",
+            "id": "9c0a-6b71-0135-a913",
+            "description": "3–6 models, maximum two squads per army. Each non-Apothecary may replace Combi-bolter with any listed heavy weapon. Two hammers per full three models. Only the Apothecary may carry a Warding Staff. No Heavy Sub-Type, Eternal Warrior, Line or Vanguard. Only one Paladin Squad may select Prime Status; custom benefit pending.",
+            "hidden": false
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Deep Strike",
+            "id": "9c0a-6b71-0136-a913",
+            "targetId": "0553-d06b-52b9-34db",
+            "type": "rule",
+            "hidden": false
+          }
+        ]
       }
     ],
     "entryLinks": [
@@ -9036,6 +11223,28 @@
           {
             "name": "Grey Knights",
             "id": "9c09-6b71-011e-a913",
+            "targetId": "9c03-6b71-ff01-a913",
+            "primary": false
+          }
+        ]
+      },
+      {
+        "name": "Paladin Squad",
+        "id": "9c0a-6b71-0137-a913",
+        "targetId": "9c0a-6b71-002a-a913",
+        "type": "selectionEntry",
+        "hidden": false,
+        "import": true,
+        "categoryLinks": [
+          {
+            "name": "Elites",
+            "id": "9c0a-6b71-0138-a913",
+            "targetId": "5d5e-958f-e388-50b5",
+            "primary": true
+          },
+          {
+            "name": "Grey Knights",
+            "id": "9c0a-6b71-0139-a913",
             "targetId": "9c03-6b71-ff01-a913",
             "primary": false
           }
