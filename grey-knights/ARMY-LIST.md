@@ -1,11 +1,11 @@
 # Grey Knights — Liber Titan (homebrew HH3.0)
 
-Version 0.11. Separate faction catalogue: [Grey Knights.json](../Grey%20Knights.json). Strike Squad, Interceptor Squad, Purgation Squad, Sanctic Breacher Squad, Brotherhood Terminator Squad Paladin Squad and Lord Paragon have approved profiles and are implemented. The remaining entries are a design roadmap, not playable entries yet.
+Version 0.12. Separate faction catalogue: [Grey Knights.json](../Grey%20Knights.json). Strike Squad, Interceptor Squad, Purgation Squad, Sanctic Breacher Squad, Brotherhood Terminator Squad Paladin Squad and Lord Paragon have approved profiles and are implemented. The remaining entries are a design roadmap, not playable entries yet.
 
 | Role | Unit | Status |
 |---|---|---|
 | High Command | Named Grand Master (name TBD) | Planned |
-| High Command | Lord Paragon (Master of the Paladin Order) | Implemented v0.7 |
+| High Command | Lord Paragon (Master of the Paladin Order) | Implemented v0.8 |
 | High Command | Grand Master | Planned |
 | Command | Brother-Captain | Planned |
 | Command | Brotherhood Champion (Purifier) | Planned |
@@ -91,3 +91,9 @@ Strike Squad: 180 pts for Justicar + 4 Knights; additional Knights 35 each. Exac
 - Up to one additional power: Judgement of the Nine +30 WP -3 Murderous 5+ without attack penalty; Martial Ascendancy +15 WP -2 +1 S; Dominion of Silence +20 WP -3 enemy within 8 inches -1 I. Effects last current Assault Phase. Shield activation separate. Bulwark of Conviction removed.
 - Gambit Execution of the Unworthy: once per Challenge, -2 Focus Roll and +1 melee Damage for current Strike Step within Challenge only.
 - In-app validation of loadouts and detachment availability remains pending; some weapon rules are represented as profile text rather than linked definitions.
+
+## Lord Paragon v0.8 — catalogue revision 12
+- Nemesis Paragon Greatsword: IM -1, AM A, SM +3, AP2, D2; Duellist's Edge (1), Sanctic Bane. No Shred. Free.
+- Nemesis Paragon Halberd: IM +1, AM A, SM +2, AP2, D1; Duellist's Edge (1), Sanctic Bane. No Shred. +10 pts.
+- Terminus: IM I, AM A, SM +3, AP2, D2; Shred (4+), Duellist's Edge (2), Murderous (6+), Sanctic Bane. +50 pts. Replaces prior v0.7 profile.
+- All other Lord Paragon options, restrictions, rules and prices unchanged. Runtime New Recruit validation remains pending.
