@@ -6,7 +6,7 @@
     "gameSystemId": "sys-9fe4-1dc3-b7c2-73cf",
     "gameSystemRevision": 57,
     "library": false,
-    "revision": 13,
+    "revision": 14,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "authorName": "OctopiBolt - Grey Knights Homebrew",
@@ -133,6 +133,12 @@
         "name": "Interceptor Sanctic Discipline",
         "id": "9c06-6b71-000c-a913",
         "description": "This unit knows exactly one of the six selectable psychic powers. Aegis of Titan is a free choice, not mandatory. Ætheric Shunt is a built-in special rule, not a selectable power. Use core psychic action limits and Perils of the Warp. Select any eligible Grey Knight in the unit as Focus. All selectable powers target the caster's own unit. Apply listed WP modifiers to Manifestation Checks.",
+        "hidden": false
+      },
+      {
+        "name": "Purifying Cascade (X)",
+        "id": "9c0e-6b71-0001-a913",
+        "description": "After resolving the Strike Group, for each enemy model destroyed by a melee weapon with this rule, its unit suffers one additional automatic hit at Strength X, AP -, Damage 1. Applies against all enemy model types. Additional hits inherit no weapon special rules and cannot trigger Purifying Cascade again.",
         "hidden": false
       }
     ],
@@ -8944,7 +8950,7 @@
               {
                 "name": "IM",
                 "typeId": "6eec-4093-f946-1014",
-                "$text": "I"
+                "$text": "-1"
               },
               {
                 "name": "AM",
@@ -8969,7 +8975,7 @@
               {
                 "name": "Special Rules",
                 "typeId": "ebe0-7b28-b40c-694e",
-                "$text": "Shred (4+), Sanctic Bane"
+                "$text": "Duellist's Edge (1), Sanctic Bane"
               },
               {
                 "name": "Traits",
@@ -9029,7 +9035,7 @@
               {
                 "name": "Special Rules",
                 "typeId": "ebe0-7b28-b40c-694e",
-                "$text": "Shred (5+), Sanctic Bane"
+                "$text": "Sanctic Bane"
               },
               {
                 "name": "Traits",
@@ -9124,7 +9130,7 @@
               {
                 "name": "IM",
                 "typeId": "6eec-4093-f946-1014",
-                "$text": "-1"
+                "$text": "-3"
               },
               {
                 "name": "AM",
@@ -13062,6 +13068,1141 @@
             "hidden": false
           }
         ]
+      },
+      {
+        "name": "Nemesis Purifier Blade",
+        "id": "9c0e-6b71-0007-a913",
+        "type": "upgrade",
+        "hidden": false,
+        "profiles": [
+          {
+            "name": "Nemesis Purifier Blade",
+            "id": "9c0e-6b71-0002-a913",
+            "typeId": "3587-6dcd-005c-c263",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {
+                "name": "IM",
+                "typeId": "6eec-4093-f946-1014",
+                "$text": "I"
+              },
+              {
+                "name": "AM",
+                "typeId": "03d0-6094-84f0-e27e",
+                "$text": "A"
+              },
+              {
+                "name": "SM",
+                "typeId": "4505-de6f-d4ae-6280",
+                "$text": "+1"
+              },
+              {
+                "name": "AP",
+                "typeId": "a014-126b-3b7b-27e8",
+                "$text": "3"
+              },
+              {
+                "name": "D",
+                "typeId": "6a9d-4feb-065a-33e7",
+                "$text": "1"
+              },
+              {
+                "name": "Special Rules",
+                "typeId": "ebe0-7b28-b40c-694e",
+                "$text": "Breaching (4+), Shred (4+), Purifying Cascade (4), Sanctic Bane"
+              },
+              {
+                "name": "Traits",
+                "typeId": "76e3-c188-bc65-3467",
+                "$text": "Power, Psychic"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Sanctic Bane",
+            "id": "9c0e-6b71-0003-a913",
+            "targetId": "9c03-6b71-0005-a913",
+            "type": "rule",
+            "hidden": false
+          },
+          {
+            "name": "Purifying Cascade (X)",
+            "id": "9c0e-6b71-0004-a913",
+            "targetId": "9c0e-6b71-0001-a913",
+            "type": "rule",
+            "hidden": false,
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Purifying Cascade (4)"
+              }
+            ]
+          },
+          {
+            "name": "Breaching (X)",
+            "id": "9c0e-6b71-0005-a913",
+            "targetId": "b094-0b64-eb57-aed6",
+            "type": "rule",
+            "hidden": false,
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Breaching (4+)"
+              }
+            ]
+          },
+          {
+            "name": "Shred (X)",
+            "id": "9c0e-6b71-0006-a913",
+            "targetId": "d01e-f96b-b5c1-8fb1",
+            "type": "rule",
+            "hidden": false,
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Shred (4+)"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Nemesis Heavy Purifier Blade",
+        "id": "9c0e-6b71-000b-a913",
+        "type": "upgrade",
+        "hidden": false,
+        "profiles": [
+          {
+            "name": "Nemesis Heavy Purifier Blade",
+            "id": "9c0e-6b71-0008-a913",
+            "typeId": "3587-6dcd-005c-c263",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {
+                "name": "IM",
+                "typeId": "6eec-4093-f946-1014",
+                "$text": "-1"
+              },
+              {
+                "name": "AM",
+                "typeId": "03d0-6094-84f0-e27e",
+                "$text": "A"
+              },
+              {
+                "name": "SM",
+                "typeId": "4505-de6f-d4ae-6280",
+                "$text": "+3"
+              },
+              {
+                "name": "AP",
+                "typeId": "a014-126b-3b7b-27e8",
+                "$text": "2"
+              },
+              {
+                "name": "D",
+                "typeId": "6a9d-4feb-065a-33e7",
+                "$text": "2"
+              },
+              {
+                "name": "Special Rules",
+                "typeId": "ebe0-7b28-b40c-694e",
+                "$text": "Purifying Cascade (5), Sanctic Bane"
+              },
+              {
+                "name": "Traits",
+                "typeId": "76e3-c188-bc65-3467",
+                "$text": "Power, Psychic"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Sanctic Bane",
+            "id": "9c0e-6b71-0009-a913",
+            "targetId": "9c03-6b71-0005-a913",
+            "type": "rule",
+            "hidden": false
+          },
+          {
+            "name": "Purifying Cascade (X)",
+            "id": "9c0e-6b71-000a-a913",
+            "targetId": "9c0e-6b71-0001-a913",
+            "type": "rule",
+            "hidden": false,
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Purifying Cascade (5)"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Purifier Squad",
+        "id": "9c0e-6b71-0020-a913",
+        "type": "unit",
+        "costs": [
+          {
+            "name": "Point(s)",
+            "typeId": "9893-c379-920b-8982",
+            "value": 70
+          }
+        ],
+        "constraints": [
+          {
+            "id": "9c0e-6b71-0021-a913",
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 3,
+            "includeChildForces": true,
+            "includeChildSelections": true
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Knight of the Flame",
+            "id": "9c0e-6b71-0022-a913",
+            "type": "model",
+            "costs": [
+              {
+                "name": "Point(s)",
+                "typeId": "9893-c379-920b-8982",
+                "value": 0
+              }
+            ],
+            "constraints": [
+              {
+                "id": "9c0e-6b71-0054-a913",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "9c0e-6b71-0055-a913",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "categoryLinks": [
+              {
+                "name": "Infantry Model Type",
+                "id": "9c0e-6b71-0025-a913",
+                "targetId": "594d-fa82-13cb-a345",
+                "primary": false
+              },
+              {
+                "name": "Sergeant Model Sub-Type",
+                "id": "9c0e-6b71-0026-a913",
+                "targetId": "8045-89a4-76d4-fcef",
+                "primary": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Knight of the Flame",
+                "id": "9c0e-6b71-0027-a913",
+                "typeId": "a76f-8e23-8c3e-166d",
+                "typeName": "Profile",
+                "characteristics": [
+                  {
+                    "name": "Type",
+                    "typeId": "50fc-9241-d4a2-045b",
+                    "$text": "Infantry (Sergeant)"
+                  },
+                  {
+                    "name": "M",
+                    "typeId": "a106-a779-d272-5e93",
+                    "$text": "7"
+                  },
+                  {
+                    "name": "WS",
+                    "typeId": "253c-d694-4695-c89e",
+                    "$text": "6"
+                  },
+                  {
+                    "name": "BS",
+                    "typeId": "0cd5-b269-e3bc-028b",
+                    "$text": "5"
+                  },
+                  {
+                    "name": "S",
+                    "typeId": "498f-dce1-59fd-d8d7",
+                    "$text": "4"
+                  },
+                  {
+                    "name": "T",
+                    "typeId": "3120-8275-e537-ecd2",
+                    "$text": "4"
+                  },
+                  {
+                    "name": "W",
+                    "typeId": "f5cc-79a3-d302-cc1d",
+                    "$text": "2"
+                  },
+                  {
+                    "name": "I",
+                    "typeId": "af9d-7db8-dc95-71c1",
+                    "$text": "5"
+                  },
+                  {
+                    "name": "A",
+                    "typeId": "024e-bdb1-7982-25a0",
+                    "$text": "4"
+                  },
+                  {
+                    "name": "LD",
+                    "typeId": "02ad-ebe6-86e7-9fd6",
+                    "$text": "10"
+                  },
+                  {
+                    "name": "CL",
+                    "typeId": "9cd1-0e7c-2cd6-5f2f",
+                    "$text": "9"
+                  },
+                  {
+                    "name": "WP",
+                    "typeId": "f714-1726-37d3-44df",
+                    "$text": "9"
+                  },
+                  {
+                    "name": "IN",
+                    "typeId": "29c5-925d-5b1d-1e77",
+                    "$text": "9"
+                  },
+                  {
+                    "name": "SAV",
+                    "typeId": "03bd-4ecb-351d-143b",
+                    "$text": "3+"
+                  },
+                  {
+                    "name": "INV",
+                    "typeId": "a951-a772-7ce0-0b64",
+                    "$text": "-"
+                  }
+                ],
+                "sortIndex": 1
+              },
+              {
+                "name": "Grey Knights",
+                "id": "9c0e-6b71-0028-a913",
+                "typeId": "d5a9-9164-1e30-7a35",
+                "typeName": "Traits",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "typeId": "d5eb-0b8b-0f26-6233",
+                    "$text": "Loyalist, Grey Knights, Psyker, Sanctic"
+                  }
+                ]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Melee weapon",
+                "id": "9c0e-6b71-0067-a913",
+                "constraints": [
+                  {
+                    "id": "9c0e-6b71-0068-a913",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "9c0e-6b71-0069-a913",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "selectionEntries": [
+                  {
+                    "name": "Nemesis Purifier Blade",
+                    "id": "9c0e-6b71-005f-a913",
+                    "type": "upgrade",
+                    "costs": [
+                      {
+                        "name": "Point(s)",
+                        "typeId": "9893-c379-920b-8982",
+                        "value": 0
+                      }
+                    ],
+                    "entryLinks": [
+                      {
+                        "name": "Nemesis Purifier Blade",
+                        "id": "9c0e-6b71-0060-a913",
+                        "targetId": "9c0e-6b71-0007-a913",
+                        "type": "selectionEntry",
+                        "hidden": false,
+                        "import": true,
+                        "constraints": [
+                          {
+                            "id": "9c0e-6b71-0061-a913",
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "min",
+                            "value": 1
+                          },
+                          {
+                            "id": "9c0e-6b71-0062-a913",
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "max",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Nemesis Heavy Purifier Blade",
+                    "id": "9c0e-6b71-0063-a913",
+                    "type": "upgrade",
+                    "costs": [
+                      {
+                        "name": "Point(s)",
+                        "typeId": "9893-c379-920b-8982",
+                        "value": 20
+                      }
+                    ],
+                    "entryLinks": [
+                      {
+                        "name": "Nemesis Heavy Purifier Blade",
+                        "id": "9c0e-6b71-0064-a913",
+                        "targetId": "9c0e-6b71-000b-a913",
+                        "type": "selectionEntry",
+                        "hidden": false,
+                        "import": true,
+                        "constraints": [
+                          {
+                            "id": "9c0e-6b71-0065-a913",
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "min",
+                            "value": 1
+                          },
+                          {
+                            "id": "9c0e-6b71-0066-a913",
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "max",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "defaultSelectionEntryId": "9c0e-6b71-005f-a913"
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Aegis Power Armour",
+                "id": "9c0e-6b71-0048-a913",
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "9c0e-6b71-0049-a913",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "9c0e-6b71-004a-a913",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "name": "Frag Grenades",
+                "id": "9c0e-6b71-0056-a913",
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "9c0e-6b71-0057-a913",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "9c0e-6b71-0058-a913",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "name": "Krak Grenades",
+                "id": "9c0e-6b71-0059-a913",
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "9c0e-6b71-005a-a913",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "9c0e-6b71-005b-a913",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ]
+              }
+            ],
+            "entryLinks": [
+              {
+                "name": "Combi-bolter",
+                "id": "9c0e-6b71-005c-a913",
+                "targetId": "042d-9e60-db9e-c147",
+                "type": "selectionEntry",
+                "hidden": false,
+                "import": true,
+                "constraints": [
+                  {
+                    "id": "9c0e-6b71-005d-a913",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "9c0e-6b71-005e-a913",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ]
+              }
+            ],
+            "sortIndex": 1
+          },
+          {
+            "name": "Purifier",
+            "id": "9c0e-6b71-006a-a913",
+            "type": "model",
+            "costs": [
+              {
+                "name": "Point(s)",
+                "typeId": "9893-c379-920b-8982",
+                "value": 50
+              }
+            ],
+            "constraints": [
+              {
+                "id": "9c0e-6b71-00af-a913",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 4
+              },
+              {
+                "id": "9c0e-6b71-00b0-a913",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 9
+              }
+            ],
+            "categoryLinks": [
+              {
+                "name": "Infantry Model Type",
+                "id": "9c0e-6b71-006d-a913",
+                "targetId": "594d-fa82-13cb-a345",
+                "primary": false
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Purifier",
+                "id": "9c0e-6b71-006e-a913",
+                "typeId": "a76f-8e23-8c3e-166d",
+                "typeName": "Profile",
+                "characteristics": [
+                  {
+                    "name": "Type",
+                    "typeId": "50fc-9241-d4a2-045b",
+                    "$text": "Infantry"
+                  },
+                  {
+                    "name": "M",
+                    "typeId": "a106-a779-d272-5e93",
+                    "$text": "7"
+                  },
+                  {
+                    "name": "WS",
+                    "typeId": "253c-d694-4695-c89e",
+                    "$text": "5"
+                  },
+                  {
+                    "name": "BS",
+                    "typeId": "0cd5-b269-e3bc-028b",
+                    "$text": "5"
+                  },
+                  {
+                    "name": "S",
+                    "typeId": "498f-dce1-59fd-d8d7",
+                    "$text": "4"
+                  },
+                  {
+                    "name": "T",
+                    "typeId": "3120-8275-e537-ecd2",
+                    "$text": "4"
+                  },
+                  {
+                    "name": "W",
+                    "typeId": "f5cc-79a3-d302-cc1d",
+                    "$text": "2"
+                  },
+                  {
+                    "name": "I",
+                    "typeId": "af9d-7db8-dc95-71c1",
+                    "$text": "4"
+                  },
+                  {
+                    "name": "A",
+                    "typeId": "024e-bdb1-7982-25a0",
+                    "$text": "3"
+                  },
+                  {
+                    "name": "LD",
+                    "typeId": "02ad-ebe6-86e7-9fd6",
+                    "$text": "9"
+                  },
+                  {
+                    "name": "CL",
+                    "typeId": "9cd1-0e7c-2cd6-5f2f",
+                    "$text": "9"
+                  },
+                  {
+                    "name": "WP",
+                    "typeId": "f714-1726-37d3-44df",
+                    "$text": "9"
+                  },
+                  {
+                    "name": "IN",
+                    "typeId": "29c5-925d-5b1d-1e77",
+                    "$text": "8"
+                  },
+                  {
+                    "name": "SAV",
+                    "typeId": "03bd-4ecb-351d-143b",
+                    "$text": "3+"
+                  },
+                  {
+                    "name": "INV",
+                    "typeId": "a951-a772-7ce0-0b64",
+                    "$text": "-"
+                  }
+                ],
+                "sortIndex": 2
+              },
+              {
+                "name": "Grey Knights",
+                "id": "9c0e-6b71-006f-a913",
+                "typeId": "d5a9-9164-1e30-7a35",
+                "typeName": "Traits",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "typeId": "d5eb-0b8b-0f26-6233",
+                    "$text": "Loyalist, Grey Knights, Psyker, Sanctic"
+                  }
+                ]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Melee weapon",
+                "id": "9c0e-6b71-00be-a913",
+                "constraints": [
+                  {
+                    "id": "9c0e-6b71-00bf-a913",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "9c0e-6b71-00c0-a913",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "selectionEntries": [
+                  {
+                    "name": "Nemesis Purifier Blade",
+                    "id": "9c0e-6b71-00ba-a913",
+                    "type": "upgrade",
+                    "costs": [
+                      {
+                        "name": "Point(s)",
+                        "typeId": "9893-c379-920b-8982",
+                        "value": 0
+                      }
+                    ],
+                    "entryLinks": [
+                      {
+                        "name": "Nemesis Purifier Blade",
+                        "id": "9c0e-6b71-00bb-a913",
+                        "targetId": "9c0e-6b71-0007-a913",
+                        "type": "selectionEntry",
+                        "hidden": false,
+                        "import": true,
+                        "constraints": [
+                          {
+                            "id": "9c0e-6b71-00bc-a913",
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "min",
+                            "value": 1
+                          },
+                          {
+                            "id": "9c0e-6b71-00bd-a913",
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "max",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "defaultSelectionEntryId": "9c0e-6b71-00ba-a913"
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Aegis Power Armour",
+                "id": "9c0e-6b71-00a3-a913",
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "9c0e-6b71-00a4-a913",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "9c0e-6b71-00a5-a913",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "name": "Frag Grenades",
+                "id": "9c0e-6b71-00b1-a913",
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "9c0e-6b71-00b2-a913",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "9c0e-6b71-00b3-a913",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "name": "Krak Grenades",
+                "id": "9c0e-6b71-00b4-a913",
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "9c0e-6b71-00b5-a913",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "9c0e-6b71-00b6-a913",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ]
+              }
+            ],
+            "entryLinks": [
+              {
+                "name": "Combi-bolter",
+                "id": "9c0e-6b71-00b7-a913",
+                "targetId": "042d-9e60-db9e-c147",
+                "type": "selectionEntry",
+                "hidden": false,
+                "import": true,
+                "constraints": [
+                  {
+                    "id": "9c0e-6b71-00b8-a913",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "9c0e-6b71-00b9-a913",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ]
+              }
+            ],
+            "sortIndex": 2
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Psychic powers",
+            "id": "9c0e-6b71-00c1-a913",
+            "selectionEntries": [
+              {
+                "name": "Cleansing Flame",
+                "id": "9c0e-6b71-000c-a913",
+                "type": "upgrade",
+                "costs": [
+                  {
+                    "name": "Point(s)",
+                    "typeId": "9893-c379-920b-8982",
+                    "value": 0
+                  }
+                ],
+                "rules": [
+                  {
+                    "name": "Cleansing Flame",
+                    "id": "9c0e-6b71-000d-a913",
+                    "description": "WP -2. At the start of your Assault Phase, before declaring charges, select one enemy unit within 8 inches. On success it suffers one automatic hit per surviving Purifier or Knight of the Flame in this unit: RS5 AP4 D1, Breaching (5+), Shred (5+), Sanctic Bane, Psychic. Does not replace normal attacks or shooting; normal psychic action limits apply.",
+                    "hidden": false
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "9c0e-6b71-0010-a913",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "9c0e-6b71-0011-a913",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "name": "Aegis of Purity",
+                "id": "9c0e-6b71-000e-a913",
+                "type": "upgrade",
+                "costs": [
+                  {
+                    "name": "Point(s)",
+                    "typeId": "9893-c379-920b-8982",
+                    "value": 0
+                  }
+                ],
+                "rules": [
+                  {
+                    "name": "Aegis of Purity",
+                    "id": "9c0e-6b71-000f-a913",
+                    "description": "WP -3. At the start of your Movement Phase, on success all models in this unit gain SAV 2+ and Feel No Pain (5+) until the start of your next Player Turn.",
+                    "hidden": false
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "9c0e-6b71-0012-a913",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "9c0e-6b71-0013-a913",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Choose up to one additional power",
+                "id": "9c0e-6b71-00c2-a913",
+                "constraints": [
+                  {
+                    "id": "9c0e-6b71-00c3-a913",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 0
+                  },
+                  {
+                    "id": "9c0e-6b71-00c4-a913",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "selectionEntries": [
+                  {
+                    "name": "Sanctified Blades",
+                    "id": "9c0e-6b71-0014-a913",
+                    "type": "upgrade",
+                    "costs": [
+                      {
+                        "name": "Point(s)",
+                        "typeId": "9893-c379-920b-8982",
+                        "value": 15
+                      }
+                    ],
+                    "rules": [
+                      {
+                        "name": "Sanctified Blades",
+                        "id": "9c0e-6b71-0015-a913",
+                        "description": "WP -2. At the start of your Assault Phase, on success all models gain +1 Strength for melee attacks until end of phase. Does not modify fixed Purifying Cascade Strength or Breaching/Shred thresholds.",
+                        "hidden": false
+                      }
+                    ],
+                    "constraints": [
+                      {
+                        "id": "9c0e-6b71-001c-a913",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Purifying Nova",
+                    "id": "9c0e-6b71-0016-a913",
+                    "type": "upgrade",
+                    "costs": [
+                      {
+                        "name": "Point(s)",
+                        "typeId": "9893-c379-920b-8982",
+                        "value": 25
+                      }
+                    ],
+                    "rules": [
+                      {
+                        "name": "Purifying Nova",
+                        "id": "9c0e-6b71-0017-a913",
+                        "description": "WP -3. At the start of your Assault Phase, on success each enemy unit within 6 inches of the Focus suffers D6 automatic hits at RS5 AP4 D1, Breaching (5+), Panic (1), Sanctic Bane, Psychic.",
+                        "hidden": false
+                      }
+                    ],
+                    "constraints": [
+                      {
+                        "id": "9c0e-6b71-001d-a913",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Incandescent Wrath",
+                    "id": "9c0e-6b71-0018-a913",
+                    "type": "upgrade",
+                    "costs": [
+                      {
+                        "name": "Point(s)",
+                        "typeId": "9893-c379-920b-8982",
+                        "value": 25
+                      }
+                    ],
+                    "rules": [
+                      {
+                        "name": "Incandescent Wrath",
+                        "id": "9c0e-6b71-0019-a913",
+                        "description": "WP -3. At the start of your Shooting Phase, on success all ranged weapons in this unit gain Deflagrate until end of phase. Does not stack with existing Deflagrate.",
+                        "hidden": false
+                      }
+                    ],
+                    "constraints": [
+                      {
+                        "id": "9c0e-6b71-001e-a913",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Soulfire of Titan",
+                    "id": "9c0e-6b71-001a-a913",
+                    "type": "upgrade",
+                    "costs": [
+                      {
+                        "name": "Point(s)",
+                        "typeId": "9893-c379-920b-8982",
+                        "value": 45
+                      }
+                    ],
+                    "rules": [
+                      {
+                        "name": "Soulfire of Titan",
+                        "id": "9c0e-6b71-001b-a913",
+                        "description": "WP -4. At the start of your Assault Phase, on success enemy Invulnerable Saves against this unit's melee attacks worsen by one step until end of phase (3+ to 4+, 4+ to 5+, 5+ to 6+, 6+ lost). Non-stacking; armour saves and Feel No Pain unchanged.",
+                        "hidden": false
+                      }
+                    ],
+                    "constraints": [
+                      {
+                        "id": "9c0e-6b71-001f-a913",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "sortIndex": 3
+          }
+        ],
+        "rules": [
+          {
+            "name": "Fearless",
+            "id": "9c0e-6b71-00c5-a913",
+            "description": "This unit is Fearless.",
+            "hidden": false
+          },
+          {
+            "name": "Purifying Brotherhood",
+            "id": "9c0e-6b71-00c6-a913",
+            "description": "Models gain +1 WP for Resistance Checks against hostile psychic powers, ignore Fear (X), and may re-roll Wound Test results of 1 against models with Malefic Sub-Type. Applies alongside Sanctic Bane, subject to normal re-roll limits.",
+            "hidden": false
+          },
+          {
+            "name": "Flame of Conviction",
+            "id": "9c0e-6b71-00c7-a913",
+            "description": "While this unit has lost at least half its initial models, surviving models gain +1 WP for Manifestation Checks.",
+            "hidden": false
+          },
+          {
+            "name": "Purifier Sanctic Discipline",
+            "id": "9c0e-6b71-00c8-a913",
+            "description": "Cleansing Flame and Aegis of Purity are innate; choose up to one additional power. Normal psychic action limits apply.",
+            "hidden": false
+          },
+          {
+            "name": "Elite of Titan — No Prime Status",
+            "id": "9c0e-6b71-00c9-a913",
+            "description": "This unit cannot gain Prime Status or Prime Advantages in any detachment. Maximum three Purifier Squads in the entire roster. Combi-bolters only; no heavy or special ranged weapon options. Only Purifier Blades, with a Heavy Purifier Blade available to Knight of the Flame.",
+            "hidden": false
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Vanguard (X)",
+            "id": "9c0e-6b71-00ca-a913",
+            "targetId": "530f-b733-993c-ec84",
+            "type": "rule",
+            "hidden": false,
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Vanguard (1)"
+              }
+            ]
+          }
+        ]
       }
     ],
     "entryLinks": [
@@ -13214,6 +14355,28 @@
           {
             "name": "Grey Knights",
             "id": "9c0b-6b71-00c7-a913",
+            "targetId": "9c03-6b71-ff01-a913",
+            "primary": false
+          }
+        ]
+      },
+      {
+        "name": "Purifier Squad",
+        "id": "9c0e-6b71-00cb-a913",
+        "targetId": "9c0e-6b71-0020-a913",
+        "type": "selectionEntry",
+        "hidden": false,
+        "import": true,
+        "categoryLinks": [
+          {
+            "name": "Elites",
+            "id": "9c0e-6b71-00cc-a913",
+            "targetId": "5d5e-958f-e388-50b5",
+            "primary": true
+          },
+          {
+            "name": "Grey Knights",
+            "id": "9c0e-6b71-00cd-a913",
             "targetId": "9c03-6b71-ff01-a913",
             "primary": false
           }
