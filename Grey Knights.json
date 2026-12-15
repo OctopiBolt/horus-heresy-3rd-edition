@@ -6,7 +6,7 @@
     "gameSystemId": "sys-9fe4-1dc3-b7c2-73cf",
     "gameSystemRevision": 57,
     "library": false,
-    "revision": 4,
+    "revision": 5,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "authorName": "OctopiBolt - Grey Knights Homebrew",
@@ -102,7 +102,13 @@
       {
         "name": "Strike Squad Equipment Limits",
         "id": "9c03-6b71-0009-a913",
-        "description": "For each full five models, up to two models in total may carry a Nemesis Daemon Hammer or Nemesis Warding Staff, and up to one model may carry a Heavy Psy-lance with Nemesis Dagger. Each model takes exactly one weapon loadout. Only the Justicar may take a Nemesis Greatsword.",
+        "description": "For every full five models in the unit, up to one Grey Knight (not the Justicar) may exchange its melee weapon for either a Nemesis Daemon Hammer OR a Nemesis Warding Staff, and independently up to one different Grey Knight may exchange its entire loadout for a Heavy Psy-lance and Nemesis Dagger. The Justicar may take a Force Sword, Falchions, Force Halberd or Greatsword only; the Greatsword is exclusive to the Justicar. Each model takes exactly one loadout.",
+        "hidden": false
+      },
+      {
+        "name": "Deep Strike",
+        "id": "9c05-6b71-000b-a913",
+        "description": "A Strike Squad that selects Ætheric Translocation or Gate of Infinity gains the Deep Strike Special Rule on all its models while that power is known. It may enter from Reserves using the standard Deep Strike rules; this does not require a separate Manifestation Check or expend the on-battlefield teleportation power. On-battlefield teleportation still requires the stated check and obeys Teleportation Restrictions.",
         "hidden": false
       }
     ],
@@ -244,7 +250,8 @@
                     "typeId": "a951-a772-7ce0-0b64",
                     "$text": "-"
                   }
-                ]
+                ],
+                "sortIndex": 1
               },
               {
                 "name": "Grey Knights",
@@ -348,7 +355,8 @@
                           }
                         ]
                       }
-                    ]
+                    ],
+                    "sortIndex": 1
                   },
                   {
                     "name": "Combi-bolter + Nemesis Falchions",
@@ -414,7 +422,8 @@
                           }
                         ]
                       }
-                    ]
+                    ],
+                    "sortIndex": 2
                   },
                   {
                     "name": "Combi-bolter + Nemesis Force Halberd",
@@ -480,155 +489,8 @@
                           }
                         ]
                       }
-                    ]
-                  },
-                  {
-                    "name": "Combi-bolter + Nemesis Daemon Hammer",
-                    "id": "9c03-6b71-0053-a913",
-                    "type": "upgrade",
-                    "costs": [
-                      {
-                        "name": "Point(s)",
-                        "typeId": "9893-c379-920b-8982",
-                        "value": 15
-                      }
                     ],
-                    "entryLinks": [
-                      {
-                        "name": "Combi-bolter",
-                        "id": "9c03-6b71-0054-a913",
-                        "targetId": "042d-9e60-db9e-c147",
-                        "type": "selectionEntry",
-                        "hidden": false,
-                        "import": true,
-                        "constraints": [
-                          {
-                            "id": "9c03-6b71-0055-a913",
-                            "field": "selections",
-                            "scope": "parent",
-                            "shared": true,
-                            "type": "min",
-                            "value": 1
-                          },
-                          {
-                            "id": "9c03-6b71-0056-a913",
-                            "field": "selections",
-                            "scope": "parent",
-                            "shared": true,
-                            "type": "max",
-                            "value": 1
-                          }
-                        ]
-                      },
-                      {
-                        "name": "Nemesis Daemon Hammer",
-                        "id": "9c03-6b71-0057-a913",
-                        "targetId": "9c03-6b71-0019-a913",
-                        "type": "selectionEntry",
-                        "hidden": false,
-                        "import": true,
-                        "constraints": [
-                          {
-                            "id": "9c03-6b71-0058-a913",
-                            "field": "selections",
-                            "scope": "parent",
-                            "shared": true,
-                            "type": "min",
-                            "value": 1
-                          },
-                          {
-                            "id": "9c03-6b71-0059-a913",
-                            "field": "selections",
-                            "scope": "parent",
-                            "shared": true,
-                            "type": "max",
-                            "value": 1
-                          }
-                        ]
-                      }
-                    ],
-                    "categoryLinks": [
-                      {
-                        "name": "Nemesis heavy melee allowance",
-                        "id": "9c03-6b71-005a-a913",
-                        "targetId": "9c03-6b71-0002-a913",
-                        "primary": false
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Combi-bolter + Nemesis Warding Staff",
-                    "id": "9c03-6b71-005b-a913",
-                    "type": "upgrade",
-                    "costs": [
-                      {
-                        "name": "Point(s)",
-                        "typeId": "9893-c379-920b-8982",
-                        "value": 10
-                      }
-                    ],
-                    "entryLinks": [
-                      {
-                        "name": "Combi-bolter",
-                        "id": "9c03-6b71-005c-a913",
-                        "targetId": "042d-9e60-db9e-c147",
-                        "type": "selectionEntry",
-                        "hidden": false,
-                        "import": true,
-                        "constraints": [
-                          {
-                            "id": "9c03-6b71-005d-a913",
-                            "field": "selections",
-                            "scope": "parent",
-                            "shared": true,
-                            "type": "min",
-                            "value": 1
-                          },
-                          {
-                            "id": "9c03-6b71-005e-a913",
-                            "field": "selections",
-                            "scope": "parent",
-                            "shared": true,
-                            "type": "max",
-                            "value": 1
-                          }
-                        ]
-                      },
-                      {
-                        "name": "Nemesis Warding Staff",
-                        "id": "9c03-6b71-005f-a913",
-                        "targetId": "9c03-6b71-001d-a913",
-                        "type": "selectionEntry",
-                        "hidden": false,
-                        "import": true,
-                        "constraints": [
-                          {
-                            "id": "9c03-6b71-0060-a913",
-                            "field": "selections",
-                            "scope": "parent",
-                            "shared": true,
-                            "type": "min",
-                            "value": 1
-                          },
-                          {
-                            "id": "9c03-6b71-0061-a913",
-                            "field": "selections",
-                            "scope": "parent",
-                            "shared": true,
-                            "type": "max",
-                            "value": 1
-                          }
-                        ]
-                      }
-                    ],
-                    "categoryLinks": [
-                      {
-                        "name": "Nemesis heavy melee allowance",
-                        "id": "9c03-6b71-0062-a913",
-                        "targetId": "9c03-6b71-0002-a913",
-                        "primary": false
-                      }
-                    ]
+                    "sortIndex": 3
                   },
                   {
                     "name": "Combi-bolter + Nemesis Greatsword",
@@ -694,83 +556,11 @@
                           }
                         ]
                       }
-                    ]
-                  },
-                  {
-                    "name": "Heavy Psy-lance + Nemesis Dagger",
-                    "id": "9c03-6b71-006a-a913",
-                    "type": "upgrade",
-                    "costs": [
-                      {
-                        "name": "Point(s)",
-                        "typeId": "9893-c379-920b-8982",
-                        "value": 20
-                      }
                     ],
-                    "entryLinks": [
-                      {
-                        "name": "Heavy Psy-lance",
-                        "id": "9c03-6b71-006b-a913",
-                        "targetId": "9c03-6b71-002a-a913",
-                        "type": "selectionEntry",
-                        "hidden": false,
-                        "import": true,
-                        "constraints": [
-                          {
-                            "id": "9c03-6b71-006c-a913",
-                            "field": "selections",
-                            "scope": "parent",
-                            "shared": true,
-                            "type": "min",
-                            "value": 1
-                          },
-                          {
-                            "id": "9c03-6b71-006d-a913",
-                            "field": "selections",
-                            "scope": "parent",
-                            "shared": true,
-                            "type": "max",
-                            "value": 1
-                          }
-                        ]
-                      },
-                      {
-                        "name": "Nemesis Dagger",
-                        "id": "9c03-6b71-006e-a913",
-                        "targetId": "9c03-6b71-0026-a913",
-                        "type": "selectionEntry",
-                        "hidden": false,
-                        "import": true,
-                        "constraints": [
-                          {
-                            "id": "9c03-6b71-006f-a913",
-                            "field": "selections",
-                            "scope": "parent",
-                            "shared": true,
-                            "type": "min",
-                            "value": 1
-                          },
-                          {
-                            "id": "9c03-6b71-0070-a913",
-                            "field": "selections",
-                            "scope": "parent",
-                            "shared": true,
-                            "type": "max",
-                            "value": 1
-                          }
-                        ]
-                      }
-                    ],
-                    "categoryLinks": [
-                      {
-                        "name": "Heavy Psy-lance allowance",
-                        "id": "9c03-6b71-0071-a913",
-                        "targetId": "9c03-6b71-0003-a913",
-                        "primary": false
-                      }
-                    ]
+                    "sortIndex": 4
                   }
-                ]
+                ],
+                "sortIndex": 5
               }
             ],
             "selectionEntries": [
@@ -874,7 +664,8 @@
                   }
                 ]
               }
-            ]
+            ],
+            "sortIndex": 1
           },
           {
             "name": "Grey Knight",
@@ -995,7 +786,8 @@
                     "typeId": "a951-a772-7ce0-0b64",
                     "$text": "-"
                   }
-                ]
+                ],
+                "sortIndex": 2
               },
               {
                 "name": "Grey Knights",
@@ -1099,7 +891,8 @@
                           }
                         ]
                       }
-                    ]
+                    ],
+                    "sortIndex": 1
                   },
                   {
                     "name": "Combi-bolter + Nemesis Falchions",
@@ -1165,7 +958,8 @@
                           }
                         ]
                       }
-                    ]
+                    ],
+                    "sortIndex": 2
                   },
                   {
                     "name": "Combi-bolter + Nemesis Force Halberd",
@@ -1231,155 +1025,8 @@
                           }
                         ]
                       }
-                    ]
-                  },
-                  {
-                    "name": "Combi-bolter + Nemesis Daemon Hammer",
-                    "id": "9c03-6b71-009d-a913",
-                    "type": "upgrade",
-                    "costs": [
-                      {
-                        "name": "Point(s)",
-                        "typeId": "9893-c379-920b-8982",
-                        "value": 15
-                      }
                     ],
-                    "entryLinks": [
-                      {
-                        "name": "Combi-bolter",
-                        "id": "9c03-6b71-009e-a913",
-                        "targetId": "042d-9e60-db9e-c147",
-                        "type": "selectionEntry",
-                        "hidden": false,
-                        "import": true,
-                        "constraints": [
-                          {
-                            "id": "9c03-6b71-009f-a913",
-                            "field": "selections",
-                            "scope": "parent",
-                            "shared": true,
-                            "type": "min",
-                            "value": 1
-                          },
-                          {
-                            "id": "9c03-6b71-00a0-a913",
-                            "field": "selections",
-                            "scope": "parent",
-                            "shared": true,
-                            "type": "max",
-                            "value": 1
-                          }
-                        ]
-                      },
-                      {
-                        "name": "Nemesis Daemon Hammer",
-                        "id": "9c03-6b71-00a1-a913",
-                        "targetId": "9c03-6b71-0019-a913",
-                        "type": "selectionEntry",
-                        "hidden": false,
-                        "import": true,
-                        "constraints": [
-                          {
-                            "id": "9c03-6b71-00a2-a913",
-                            "field": "selections",
-                            "scope": "parent",
-                            "shared": true,
-                            "type": "min",
-                            "value": 1
-                          },
-                          {
-                            "id": "9c03-6b71-00a3-a913",
-                            "field": "selections",
-                            "scope": "parent",
-                            "shared": true,
-                            "type": "max",
-                            "value": 1
-                          }
-                        ]
-                      }
-                    ],
-                    "categoryLinks": [
-                      {
-                        "name": "Nemesis heavy melee allowance",
-                        "id": "9c03-6b71-00a4-a913",
-                        "targetId": "9c03-6b71-0002-a913",
-                        "primary": false
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Combi-bolter + Nemesis Warding Staff",
-                    "id": "9c03-6b71-00a5-a913",
-                    "type": "upgrade",
-                    "costs": [
-                      {
-                        "name": "Point(s)",
-                        "typeId": "9893-c379-920b-8982",
-                        "value": 10
-                      }
-                    ],
-                    "entryLinks": [
-                      {
-                        "name": "Combi-bolter",
-                        "id": "9c03-6b71-00a6-a913",
-                        "targetId": "042d-9e60-db9e-c147",
-                        "type": "selectionEntry",
-                        "hidden": false,
-                        "import": true,
-                        "constraints": [
-                          {
-                            "id": "9c03-6b71-00a7-a913",
-                            "field": "selections",
-                            "scope": "parent",
-                            "shared": true,
-                            "type": "min",
-                            "value": 1
-                          },
-                          {
-                            "id": "9c03-6b71-00a8-a913",
-                            "field": "selections",
-                            "scope": "parent",
-                            "shared": true,
-                            "type": "max",
-                            "value": 1
-                          }
-                        ]
-                      },
-                      {
-                        "name": "Nemesis Warding Staff",
-                        "id": "9c03-6b71-00a9-a913",
-                        "targetId": "9c03-6b71-001d-a913",
-                        "type": "selectionEntry",
-                        "hidden": false,
-                        "import": true,
-                        "constraints": [
-                          {
-                            "id": "9c03-6b71-00aa-a913",
-                            "field": "selections",
-                            "scope": "parent",
-                            "shared": true,
-                            "type": "min",
-                            "value": 1
-                          },
-                          {
-                            "id": "9c03-6b71-00ab-a913",
-                            "field": "selections",
-                            "scope": "parent",
-                            "shared": true,
-                            "type": "max",
-                            "value": 1
-                          }
-                        ]
-                      }
-                    ],
-                    "categoryLinks": [
-                      {
-                        "name": "Nemesis heavy melee allowance",
-                        "id": "9c03-6b71-00ac-a913",
-                        "targetId": "9c03-6b71-0002-a913",
-                        "primary": false
-                      }
-                    ]
+                    "sortIndex": 3
                   },
                   {
                     "name": "Heavy Psy-lance + Nemesis Dagger",
@@ -1453,9 +1100,230 @@
                         "targetId": "9c03-6b71-0003-a913",
                         "primary": false
                       }
+                    ],
+                    "constraints": [
+                      {
+                        "id": "9c05-6b71-0003-a913",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "max",
+                        "value": 0
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "9c05-6b71-0003-a913",
+                        "type": "increment",
+                        "value": 1,
+                        "repeats": [
+                          {
+                            "childId": "model",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "repeats": 1,
+                            "roundUp": false,
+                            "scope": "unit",
+                            "shared": true,
+                            "value": 5
+                          }
+                        ]
+                      }
+                    ],
+                    "sortIndex": 5
+                  }
+                ],
+                "selectionEntryGroups": [
+                  {
+                    "name": "1 in 5 — Daemon Hammer or Warding Staff",
+                    "id": "9c05-6b71-0001-a913",
+                    "sortIndex": 4,
+                    "selectionEntries": [
+                      {
+                        "name": "Combi-bolter + Nemesis Daemon Hammer",
+                        "id": "9c03-6b71-009d-a913",
+                        "type": "upgrade",
+                        "costs": [
+                          {
+                            "name": "Point(s)",
+                            "typeId": "9893-c379-920b-8982",
+                            "value": 15
+                          }
+                        ],
+                        "entryLinks": [
+                          {
+                            "name": "Combi-bolter",
+                            "id": "9c03-6b71-009e-a913",
+                            "targetId": "042d-9e60-db9e-c147",
+                            "type": "selectionEntry",
+                            "hidden": false,
+                            "import": true,
+                            "constraints": [
+                              {
+                                "id": "9c03-6b71-009f-a913",
+                                "field": "selections",
+                                "scope": "parent",
+                                "shared": true,
+                                "type": "min",
+                                "value": 1
+                              },
+                              {
+                                "id": "9c03-6b71-00a0-a913",
+                                "field": "selections",
+                                "scope": "parent",
+                                "shared": true,
+                                "type": "max",
+                                "value": 1
+                              }
+                            ]
+                          },
+                          {
+                            "name": "Nemesis Daemon Hammer",
+                            "id": "9c03-6b71-00a1-a913",
+                            "targetId": "9c03-6b71-0019-a913",
+                            "type": "selectionEntry",
+                            "hidden": false,
+                            "import": true,
+                            "constraints": [
+                              {
+                                "id": "9c03-6b71-00a2-a913",
+                                "field": "selections",
+                                "scope": "parent",
+                                "shared": true,
+                                "type": "min",
+                                "value": 1
+                              },
+                              {
+                                "id": "9c03-6b71-00a3-a913",
+                                "field": "selections",
+                                "scope": "parent",
+                                "shared": true,
+                                "type": "max",
+                                "value": 1
+                              }
+                            ]
+                          }
+                        ],
+                        "categoryLinks": [
+                          {
+                            "name": "Nemesis heavy melee allowance",
+                            "id": "9c03-6b71-00a4-a913",
+                            "targetId": "9c03-6b71-0002-a913",
+                            "primary": false
+                          }
+                        ],
+                        "sortIndex": 1
+                      },
+                      {
+                        "name": "Combi-bolter + Nemesis Warding Staff",
+                        "id": "9c03-6b71-00a5-a913",
+                        "type": "upgrade",
+                        "costs": [
+                          {
+                            "name": "Point(s)",
+                            "typeId": "9893-c379-920b-8982",
+                            "value": 10
+                          }
+                        ],
+                        "entryLinks": [
+                          {
+                            "name": "Combi-bolter",
+                            "id": "9c03-6b71-00a6-a913",
+                            "targetId": "042d-9e60-db9e-c147",
+                            "type": "selectionEntry",
+                            "hidden": false,
+                            "import": true,
+                            "constraints": [
+                              {
+                                "id": "9c03-6b71-00a7-a913",
+                                "field": "selections",
+                                "scope": "parent",
+                                "shared": true,
+                                "type": "min",
+                                "value": 1
+                              },
+                              {
+                                "id": "9c03-6b71-00a8-a913",
+                                "field": "selections",
+                                "scope": "parent",
+                                "shared": true,
+                                "type": "max",
+                                "value": 1
+                              }
+                            ]
+                          },
+                          {
+                            "name": "Nemesis Warding Staff",
+                            "id": "9c03-6b71-00a9-a913",
+                            "targetId": "9c03-6b71-001d-a913",
+                            "type": "selectionEntry",
+                            "hidden": false,
+                            "import": true,
+                            "constraints": [
+                              {
+                                "id": "9c03-6b71-00aa-a913",
+                                "field": "selections",
+                                "scope": "parent",
+                                "shared": true,
+                                "type": "min",
+                                "value": 1
+                              },
+                              {
+                                "id": "9c03-6b71-00ab-a913",
+                                "field": "selections",
+                                "scope": "parent",
+                                "shared": true,
+                                "type": "max",
+                                "value": 1
+                              }
+                            ]
+                          }
+                        ],
+                        "categoryLinks": [
+                          {
+                            "name": "Nemesis heavy melee allowance",
+                            "id": "9c03-6b71-00ac-a913",
+                            "targetId": "9c03-6b71-0002-a913",
+                            "primary": false
+                          }
+                        ],
+                        "sortIndex": 2
+                      }
+                    ],
+                    "constraints": [
+                      {
+                        "id": "9c05-6b71-0002-a913",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "max",
+                        "value": 0
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "9c05-6b71-0002-a913",
+                        "type": "increment",
+                        "value": 1,
+                        "repeats": [
+                          {
+                            "childId": "model",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "repeats": 1,
+                            "roundUp": false,
+                            "scope": "unit",
+                            "shared": true,
+                            "value": 5
+                          }
+                        ]
+                      }
                     ]
                   }
-                ]
+                ],
+                "sortIndex": 5
               }
             ],
             "selectionEntries": [
@@ -1559,74 +1427,19 @@
                   }
                 ]
               }
-            ]
-          },
-          {
-            "name": "Aegis of Titan",
-            "id": "9c03-6b71-002e-a913",
-            "type": "upgrade",
-            "costs": [
-              {
-                "name": "Point(s)",
-                "typeId": "9893-c379-920b-8982",
-                "value": 0
-              }
             ],
-            "rules": [
-              {
-                "name": "Aegis of Titan",
-                "id": "9c03-6b71-002f-a913",
-                "description": "WP modifier 0. At the start of your Movement Phase, on success the unit gains Feel No Pain (5+) until the start of your next Player Turn. Apply normal Damage Mitigation restrictions.",
-                "hidden": false
-              }
-            ],
-            "constraints": [
-              {
-                "id": "9c03-6b71-00cb-a913",
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "type": "min",
-                "value": 1
-              },
-              {
-                "id": "9c03-6b71-00cc-a913",
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ]
+            "sortIndex": 2
           }
         ],
         "selectionEntryGroups": [
           {
-            "name": "Additional psychic power",
-            "id": "9c03-6b71-00cd-a913",
-            "defaultSelectionEntryId": "9c03-6b71-0030-a913",
-            "constraints": [
-              {
-                "id": "9c03-6b71-00ce-a913",
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "type": "min",
-                "value": 1
-              },
-              {
-                "id": "9c03-6b71-00cf-a913",
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
+            "name": "Psychic powers",
+            "id": "9c05-6b71-000a-a913",
+            "sortIndex": 3,
             "selectionEntries": [
               {
-                "name": "Hammerhand",
-                "id": "9c03-6b71-0030-a913",
+                "name": "Aegis of Titan",
+                "id": "9c03-6b71-002e-a913",
                 "type": "upgrade",
                 "costs": [
                   {
@@ -1636,131 +1449,278 @@
                   }
                 ],
                 "rules": [
+                  {
+                    "name": "Aegis of Titan",
+                    "id": "9c03-6b71-002f-a913",
+                    "description": "WP modifier 0. At the start of your Movement Phase, on success the unit gains Feel No Pain (5+) until the start of your next Player Turn. Apply normal Damage Mitigation restrictions.",
+                    "hidden": false
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "9c03-6b71-00cb-a913",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "9c03-6b71-00cc-a913",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "sortIndex": 1
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Choose one additional power",
+                "id": "9c03-6b71-00cd-a913",
+                "defaultSelectionEntryId": "9c03-6b71-0030-a913",
+                "constraints": [
+                  {
+                    "id": "9c03-6b71-00ce-a913",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "9c03-6b71-00cf-a913",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "selectionEntries": [
                   {
                     "name": "Hammerhand",
-                    "id": "9c03-6b71-0031-a913",
-                    "description": "WP modifier 0. Start of your Assault Phase, before charges. On success Grey Knights models in the unit gain +1 S until the end of that phase.",
-                    "hidden": false
-                  }
-                ]
-              },
-              {
-                "name": "Ætheric Translocation",
-                "id": "9c03-6b71-0032-a913",
-                "type": "upgrade",
-                "costs": [
-                  {
-                    "name": "Point(s)",
-                    "typeId": "9893-c379-920b-8982",
-                    "value": 0
-                  }
-                ],
-                "rules": [
+                    "id": "9c03-6b71-0030-a913",
+                    "type": "upgrade",
+                    "costs": [
+                      {
+                        "name": "Point(s)",
+                        "typeId": "9893-c379-920b-8982",
+                        "value": 0
+                      }
+                    ],
+                    "rules": [
+                      {
+                        "name": "Hammerhand",
+                        "id": "9c03-6b71-0031-a913",
+                        "description": "WP modifier 0. Start of your Assault Phase, before charges. On success Grey Knights models in the unit gain +1 S until the end of that phase.",
+                        "hidden": false
+                      }
+                    ],
+                    "sortIndex": 1,
+                    "constraints": [
+                      {
+                        "id": "9c05-6b71-0004-a913",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ]
+                  },
                   {
                     "name": "Ætheric Translocation",
-                    "id": "9c03-6b71-0033-a913",
-                    "description": "WP modifier 0. Once successfully per battle, in your Move Sub-Phase from Battle Turn 2. On success teleport anywhere legal instead of normal movement; see Teleportation Restrictions.",
-                    "hidden": false
-                  }
-                ],
-                "infoLinks": [
-                  {
-                    "name": "Teleportation Restrictions",
-                    "id": "9c03-6b71-0034-a913",
-                    "targetId": "9c03-6b71-0008-a913",
-                    "type": "rule",
-                    "hidden": false
-                  }
-                ]
-              },
-              {
-                "name": "Astral Aim",
-                "id": "9c03-6b71-0035-a913",
-                "type": "upgrade",
-                "costs": [
-                  {
-                    "name": "Point(s)",
-                    "typeId": "9893-c379-920b-8982",
-                    "value": 5
-                  }
-                ],
-                "rules": [
+                    "id": "9c03-6b71-0032-a913",
+                    "type": "upgrade",
+                    "costs": [
+                      {
+                        "name": "Point(s)",
+                        "typeId": "9893-c379-920b-8982",
+                        "value": 0
+                      }
+                    ],
+                    "rules": [
+                      {
+                        "name": "Ætheric Translocation",
+                        "id": "9c03-6b71-0033-a913",
+                        "description": "WP modifier 0. Once successfully per battle, in your Move Sub-Phase from Battle Turn 2. On success teleport anywhere legal instead of normal movement; see Teleportation Restrictions. Selecting this power grants Deep Strike to all models in the Strike Squad; see Deep Strike (Sanctic teleportation).",
+                        "hidden": false
+                      }
+                    ],
+                    "infoLinks": [
+                      {
+                        "name": "Teleportation Restrictions",
+                        "id": "9c03-6b71-0034-a913",
+                        "targetId": "9c03-6b71-0008-a913",
+                        "type": "rule",
+                        "hidden": false
+                      },
+                      {
+                        "name": "Deep Strike",
+                        "id": "9c05-6b71-000c-a913",
+                        "targetId": "9c05-6b71-000b-a913",
+                        "type": "rule",
+                        "hidden": false
+                      }
+                    ],
+                    "sortIndex": 2,
+                    "constraints": [
+                      {
+                        "id": "9c05-6b71-0005-a913",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ]
+                  },
                   {
                     "name": "Astral Aim",
-                    "id": "9c03-6b71-0036-a913",
-                    "description": "WP modifier -1. Start of your Shooting Phase. On success Grey Knights models gain +1 BS until end of phase; does not affect Snap Shots.",
-                    "hidden": false
-                  }
-                ]
-              },
-              {
-                "name": "Sanctuary",
-                "id": "9c03-6b71-0037-a913",
-                "type": "upgrade",
-                "costs": [
-                  {
-                    "name": "Point(s)",
-                    "typeId": "9893-c379-920b-8982",
-                    "value": 10
-                  }
-                ],
-                "rules": [
+                    "id": "9c03-6b71-0035-a913",
+                    "type": "upgrade",
+                    "costs": [
+                      {
+                        "name": "Point(s)",
+                        "typeId": "9893-c379-920b-8982",
+                        "value": 5
+                      }
+                    ],
+                    "rules": [
+                      {
+                        "name": "Astral Aim",
+                        "id": "9c03-6b71-0036-a913",
+                        "description": "WP modifier -1. Start of your Shooting Phase. On success Grey Knights models gain +1 BS until end of phase; does not affect Snap Shots.",
+                        "hidden": false
+                      }
+                    ],
+                    "sortIndex": 3,
+                    "constraints": [
+                      {
+                        "id": "9c05-6b71-0006-a913",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ]
+                  },
                   {
                     "name": "Sanctuary",
-                    "id": "9c03-6b71-0038-a913",
-                    "description": "WP modifier -1. At start of your Assault Phase, or as a Psychic Reaction when targeted by an enemy Shooting Attack or Charge, on success Grey Knights models gain Armour Save 2+ until end of the current phase. This is not an Invulnerable Save. Normal AP rules apply.",
-                    "hidden": false
-                  }
-                ]
-              },
-              {
-                "name": "Gate of Infinity",
-                "id": "9c03-6b71-0039-a913",
-                "type": "upgrade",
-                "costs": [
-                  {
-                    "name": "Point(s)",
-                    "typeId": "9893-c379-920b-8982",
-                    "value": 30
-                  }
-                ],
-                "rules": [
+                    "id": "9c03-6b71-0037-a913",
+                    "type": "upgrade",
+                    "costs": [
+                      {
+                        "name": "Point(s)",
+                        "typeId": "9893-c379-920b-8982",
+                        "value": 10
+                      }
+                    ],
+                    "rules": [
+                      {
+                        "name": "Sanctuary",
+                        "id": "9c03-6b71-0038-a913",
+                        "description": "WP modifier -1. At start of your Assault Phase, or as a Psychic Reaction when targeted by an enemy Shooting Attack or Charge, on success Grey Knights models gain Armour Save 2+ until end of the current phase. This is not an Invulnerable Save. Normal AP rules apply.",
+                        "hidden": false
+                      }
+                    ],
+                    "sortIndex": 4,
+                    "constraints": [
+                      {
+                        "id": "9c05-6b71-0007-a913",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ]
+                  },
                   {
                     "name": "Gate of Infinity",
-                    "id": "9c03-6b71-003a-a913",
-                    "description": "WP modifier -4. Only in your Move Sub-Phase from Battle Turn 2, instead of normal movement. On success teleport anywhere legal; see Teleportation Restrictions. May be used repeatedly. On failure normal movement is allowed.",
-                    "hidden": false
-                  }
-                ],
-                "infoLinks": [
-                  {
-                    "name": "Teleportation Restrictions",
-                    "id": "9c03-6b71-003b-a913",
-                    "targetId": "9c03-6b71-0008-a913",
-                    "type": "rule",
-                    "hidden": false
-                  }
-                ]
-              },
-              {
-                "name": "Psybolt Ammunition",
-                "id": "9c03-6b71-003c-a913",
-                "type": "upgrade",
-                "costs": [
-                  {
-                    "name": "Point(s)",
-                    "typeId": "9893-c379-920b-8982",
-                    "value": 25
-                  }
-                ],
-                "rules": [
+                    "id": "9c03-6b71-0039-a913",
+                    "type": "upgrade",
+                    "costs": [
+                      {
+                        "name": "Point(s)",
+                        "typeId": "9893-c379-920b-8982",
+                        "value": 30
+                      }
+                    ],
+                    "rules": [
+                      {
+                        "name": "Gate of Infinity",
+                        "id": "9c03-6b71-003a-a913",
+                        "description": "WP modifier -4. Only in your Move Sub-Phase from Battle Turn 2, instead of normal movement. On success teleport anywhere legal; see Teleportation Restrictions. May be used repeatedly. On failure normal movement is allowed. Selecting this power grants Deep Strike to all models in the Strike Squad; see Deep Strike (Sanctic teleportation).",
+                        "hidden": false
+                      }
+                    ],
+                    "infoLinks": [
+                      {
+                        "name": "Teleportation Restrictions",
+                        "id": "9c03-6b71-003b-a913",
+                        "targetId": "9c03-6b71-0008-a913",
+                        "type": "rule",
+                        "hidden": false
+                      },
+                      {
+                        "name": "Deep Strike",
+                        "id": "9c05-6b71-000d-a913",
+                        "targetId": "9c05-6b71-000b-a913",
+                        "type": "rule",
+                        "hidden": false
+                      }
+                    ],
+                    "sortIndex": 5,
+                    "constraints": [
+                      {
+                        "id": "9c05-6b71-0008-a913",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ]
+                  },
                   {
                     "name": "Psybolt Ammunition",
-                    "id": "9c03-6b71-003d-a913",
-                    "description": "WP modifier -2. Start of your Shooting Phase. On success Combi-bolters in this unit halve FP (round up), gain +1 RS and Breaching (6+) until end of phase. Heavy Psy-lance is unaffected.",
-                    "hidden": false
+                    "id": "9c03-6b71-003c-a913",
+                    "type": "upgrade",
+                    "costs": [
+                      {
+                        "name": "Point(s)",
+                        "typeId": "9893-c379-920b-8982",
+                        "value": 25
+                      }
+                    ],
+                    "rules": [
+                      {
+                        "name": "Psybolt Ammunition",
+                        "id": "9c03-6b71-003d-a913",
+                        "description": "WP modifier -2. Start of your Shooting Phase. On success Combi-bolters in this unit halve FP (round up), gain +1 RS and Breaching (6+) until end of phase. Heavy Psy-lance is unaffected.",
+                        "hidden": false
+                      }
+                    ],
+                    "sortIndex": 6,
+                    "constraints": [
+                      {
+                        "id": "9c05-6b71-0009-a913",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ]
                   }
-                ]
+                ],
+                "sortIndex": 2
               }
             ]
           }
@@ -1791,112 +1751,6 @@
                 "field": "name",
                 "type": "set",
                 "value": "Line (2)"
-              }
-            ]
-          }
-        ],
-        "rules": [
-          {
-            "name": "Deep Strike",
-            "id": "9c03-6b71-00d4-a913",
-            "description": "This unit may deploy using the core Deep Strike rules.",
-            "hidden": false
-          }
-        ],
-        "modifiers": [
-          {
-            "field": "error",
-            "type": "add",
-            "value": "Too many Hammer/Staff loadouts for squad size.",
-            "conditions": [
-              {
-                "field": "selections",
-                "scope": "self",
-                "childId": "9c03-6b71-00b5-a913",
-                "shared": true,
-                "type": "lessThan",
-                "value": 9
-              },
-              {
-                "field": "selections",
-                "scope": "self",
-                "childId": "9c03-6b71-0002-a913",
-                "includeChildSelections": true,
-                "shared": true,
-                "type": "greaterThan",
-                "value": 2
-              }
-            ]
-          },
-          {
-            "field": "error",
-            "type": "add",
-            "value": "Too many Hammer/Staff loadouts for squad size.",
-            "conditions": [
-              {
-                "field": "selections",
-                "scope": "self",
-                "childId": "9c03-6b71-00b5-a913",
-                "shared": true,
-                "type": "atLeast",
-                "value": 9
-              },
-              {
-                "field": "selections",
-                "scope": "self",
-                "childId": "9c03-6b71-0002-a913",
-                "includeChildSelections": true,
-                "shared": true,
-                "type": "greaterThan",
-                "value": 4
-              }
-            ]
-          },
-          {
-            "field": "error",
-            "type": "add",
-            "value": "Too many Heavy Psy-lance loadouts for squad size.",
-            "conditions": [
-              {
-                "field": "selections",
-                "scope": "self",
-                "childId": "9c03-6b71-00b5-a913",
-                "shared": true,
-                "type": "lessThan",
-                "value": 9
-              },
-              {
-                "field": "selections",
-                "scope": "self",
-                "childId": "9c03-6b71-0003-a913",
-                "includeChildSelections": true,
-                "shared": true,
-                "type": "greaterThan",
-                "value": 1
-              }
-            ]
-          },
-          {
-            "field": "error",
-            "type": "add",
-            "value": "Too many Heavy Psy-lance loadouts for squad size.",
-            "conditions": [
-              {
-                "field": "selections",
-                "scope": "self",
-                "childId": "9c03-6b71-00b5-a913",
-                "shared": true,
-                "type": "atLeast",
-                "value": 9
-              },
-              {
-                "field": "selections",
-                "scope": "self",
-                "childId": "9c03-6b71-0003-a913",
-                "includeChildSelections": true,
-                "shared": true,
-                "type": "greaterThan",
-                "value": 2
               }
             ]
           }
